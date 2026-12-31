@@ -31,6 +31,12 @@ npm run preview    # serve the built site locally
    calculator) with their height reserved, so pages do not jump when ads load. The privacy policy adds its
    advertising and analytics sections automatically when those IDs are set.
 
+## GitHub Pages trial
+
+`.github/workflows/deploy.yml` publishes every push to `main` at `https://<user>.github.io/<repo>/`. That build sets
+`BASE_PATH` (so links work in the subfolder) and `NOINDEX=1` (so search engines ignore the temporary address).
+When you move to your own domain, remove both from the workflow or delete the workflow and deploy elsewhere.
+
 ## What is on the site
 
 - `src/calculators/*.ts`: one file per calculator (inputs, math, and SEO content). See `docs/AUTHORING.md`.

@@ -1,5 +1,7 @@
 // Site-wide behavior: theme switch, search dialog, pinned calculators on the home page.
 const html = document.documentElement;
+// Empty on a normal domain; '/repo' when the site is hosted in a subfolder.
+const BASE = import.meta.env.BASE_URL.replace(/\/+$/, '');
 
 document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
   const dark = html.dataset.theme ? html.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
@@ -55,7 +57,7 @@ async function openSearch() {
   }
   if (!items) {
     try {
-      items = await (await fetch('/search.json')).json();
+      items = await (await fetch(`${BASE}/search.json`)).json();
     } catch {
       items = [];
     }
@@ -107,7 +109,7 @@ if (mine) {
   const all = [...pins, ...recent];
   if (all.length) {
     mine.querySelector('.pins')!.innerHTML = all
-      .map((r) => `<a class="btn" href="/${encodeURIComponent(r.slug)}/">${escHtml(r.name)}</a>`)
+      .map((r) => `<a class="btn" href="${BASE}/${encodeURIComponent(r.slug)}/">${escHtml(r.name)}</a>`)
       .join('');
     mine.hidden = false;
   }

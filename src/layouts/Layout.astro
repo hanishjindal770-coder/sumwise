@@ -38,7 +38,7 @@ const themeBoot = `try{var t=localStorage.getItem('sw:theme');if(t)document.docu
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+    {noindex || process.env.NOINDEX ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
     {SITE.googleSiteVerification && <meta name="google-site-verification" content={SITE.googleSiteVerification} />}
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE.name} />
