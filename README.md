@@ -31,11 +31,12 @@ npm run preview    # serve the built site locally
    calculator) with their height reserved, so pages do not jump when ads load. The privacy policy adds its
    advertising and analytics sections automatically when those IDs are set.
 
-## GitHub Pages trial
+## GitHub Pages
 
-`.github/workflows/deploy.yml` publishes every push to `main` at `https://<user>.github.io/<repo>/`. That build sets
-`BASE_PATH` (so links work in the subfolder) and `NOINDEX=1` (so search engines ignore the temporary address).
-When you move to your own domain, remove both from the workflow or delete the workflow and deploy elsewhere.
+`.github/workflows/deploy.yml` publishes every push to `main`. It reads the repository's Pages settings: with a
+custom domain it builds for that domain; without one it builds for `https://<user>.github.io/<repo>/` and marks
+the site `noindex` so the temporary address stays out of search results. After changing the custom domain in
+Settings > Pages, run the workflow again from the Actions tab.
 
 ## What is on the site
 

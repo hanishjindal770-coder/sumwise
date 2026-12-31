@@ -1,6 +1,8 @@
-# Trial deployment to GitHub Pages at https://<user>.github.io/<repo>/
-# The trial is marked noindex so search engines do not pick up the temporary address.
-# When you move to your own domain, delete this file (or set a custom domain and remove BASE_PATH and NOINDEX).
+# Deploys the site to GitHub Pages on every push to main.
+# The build adapts to the Pages settings of the repository:
+#   - With a custom domain set (Settings > Pages), it builds for that domain and lets search engines index it.
+#   - Without one, it builds for https://<user>.github.io/<repo>/ and marks the site noindex (trial mode).
+# After changing the custom domain in Settings, run this workflow again (Actions > Deploy to GitHub Pages > Run workflow).
 name: Deploy to GitHub Pages
 
 on:
@@ -26,13 +28,15 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - id: pages
+        uses: actions/configure-pages@v5
       - run: npm ci
       - run: npm test
       - run: npm run build
         env:
-          SITE_URL: https://${{ github.repository_owner }}.github.io
-          BASE_PATH: /${{ github.event.repository.name }}
-          NOINDEX: '1'
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NOINDEX: ${{ steps.pages.outputs.base_path != '' && '1' || '' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
