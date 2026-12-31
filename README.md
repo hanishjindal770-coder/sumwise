@@ -1,4 +1,4 @@
-# Sumwise: US calculator website
+# PrudentCalc: US calculator website
 
 A static calculator site built with [Astro](https://astro.build). Every page is plain HTML with the first
 result already rendered, so it loads fast and is fully readable by search engines. The math then runs live
@@ -16,10 +16,10 @@ npm run preview    # serve the built site locally
 
 ## Before you launch
 
-1. **Pick the name and domain.** Edit `site.config.mjs` (`name`, `url`, `email`). "Sumwise" and
-   `sumwise.example` are placeholders. The `url` drives canonical tags, the sitemap and social cards,
-   so it must be your real domain. Then run `node scripts/make-images.cjs "Your Name"` to regenerate the
-   share image and icons, and update `public/site.webmanifest`.
+1. **Name and domain.** The brand, domain and contact email live in `site.config.mjs` (currently PrudentCalc,
+   `https://prudentcalc.com`). The `url` drives canonical tags, the sitemap and social cards. If you change the
+   name, run `node scripts/make-images.cjs "New Name"` to regenerate the share image and icons, and update
+   `public/site.webmanifest`.
 2. **Deploy.** The `dist/` folder works on any static host. On Cloudflare Pages, Netlify or Vercel:
    build command `npm run build`, output directory `dist`. Cache headers are in `public/_headers`
    (Cloudflare/Netlify) and `vercel.json`.

@@ -1,7 +1,7 @@
 // Generates og.png and the app icons into public/. Run once, or again after changing the brand: node scripts/make-images.cjs
 const { chromium } = require('playwright');
 const path = require('path');
-const name = process.argv[2] || 'Sumwise';
+const name = process.argv[2] || 'PrudentCalc';
 (async () => {
   const b = await chromium.launch();
   const shot = async (html, w, h, file) => {
