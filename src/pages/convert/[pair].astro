@@ -1,0 +1,123 @@
+---
+// One page per popular conversion: /convert/inches-to-centimeters/
+import Layout from '../../layouts/Layout.astro';
+import Calculator from '../../components/Calculator.astro';
+import Ad from '../../components/Ad.astro';
+import { BY_SLUG } from '../../lib/registry';
+import { GROUPS, PAIRS, convert, fmtUnit, formulaText, pairSlug, tableValues, unitWord } from '../../lib/units';
+import { breadcrumbs, faqPage, webApp } from '../../lib/schema';
+
+const HOME: Record<string, string> = { length: 'length-converter', weight: 'weight-converter', volume: 'volume-converter', area: 'area-converter', speed: 'speed-converter', temperature: 'temperature-converter', data: 'data-storage-converter' };
+
+export function getStaticPaths() {
+  return PAIRS.map(([g, from, to]) => ({ params: { pair: pairSlug(GROUPS[g], from, to) }, props: { g, from, to } }));
+}
+interface Props { g: string; from: string; to: string }
+const { g, from: fromId, to: toId } = Astro.props;
+const group = GROUPS[g];
+const entry = BY_SLUG[HOME[g]];
+const from = group.units.find((x) => x.id === fromId)!;
+const to = group.units.find((x) => x.id === toId)!;
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+const one = convert(group, 1, fromId, toId);
+const back = convert(group, 1, toId, fromId);
+const isTemp = g === 'temperature';
+const path = `/convert/${pairSlug(group, fromId, toId)}/`;
+const h1 = `${cap(from.plural)} to ${cap(to.plural)} Converter`;
+const title = `${cap(from.plural)} to ${cap(to.plural)} (${from.symbol} to ${to.symbol}) Converter`;
+const formula = formulaText(group, from, to);
+const example = isTemp ? (fromId === 'f' ? 72 : fromId === 'c' ? 20 : 300) : group.defaults[0] === fromId ? group.defaults[2] : 10;
+const exampleOut = convert(group, example, fromId, toId);
+const description = isTemp
+  ? `Convert ${from.plural} to ${to.plural} with the formula ${formula}. ${fmtUnit(example)} ${from.symbol} is ${fmtUnit(exampleOut)} ${to.symbol}. Includes a conversion table.`
+  : `Convert ${from.plural} to ${to.plural}: 1 ${from.symbol} = ${fmtUnit(one)} ${to.symbol}. Free converter with the formula, a worked example and a ${from.symbol} to ${to.symbol} conversion table.`;
+const values = tableValues(group, fromId);
+const reverse = PAIRS.some(([gg, a, b]) => gg === g && a === toId && b === fromId) ? `/convert/${pairSlug(group, toId, fromId)}/` : null;
+const siblings = PAIRS.filter(([gg, a, b]) => gg === g && !(a === fromId && b === toId) && (a === fromId || b === toId || a === toId || b === fromId)).slice(0, 10);
+const faqs = [
+  isTemp
+    ? { q: `How do I convert ${from.plural} to ${to.plural}?`, a: `Use the formula ${formula}. For example, ${fmtUnit(example)} ${from.symbol} is ${fmtUnit(exampleOut)} ${to.symbol}.` }
+    : { q: `How many ${to.plural} are in ${/^[aeiou]/.test(from.name) ? 'an' : 'a'} ${from.name}?`, a: `There ${one === 1 ? 'is' : 'are'} ${fmtUnit(one)} ${unitWord(to, one)} in one ${from.name}.` },
+  ...(isTemp ? [] : [{ q: `How do I convert ${from.plural} to ${to.plural}?`, a: `${one >= 1 ? `Multiply the number of ${from.plural} by ${fmtUnit(one)}` : `Divide the number of ${from.plural} by ${fmtUnit(back)}`}. For example, ${fmtUnit(example)} ${unitWord(from, example)} is ${fmtUnit(exampleOut)} ${unitWord(to, exampleOut)}.` }]),
+  ...(isTemp ? [] : [{ q: `How many ${from.plural} are in ${/^[aeiou]/.test(to.name) ? 'an' : 'a'} ${to.name}?`, a: `There ${back === 1 ? 'is' : 'are'} ${fmtUnit(back)} ${unitWord(from, back)} in one ${to.name}.` }]),
+];
+---
+
+<Layout
+  title={title.length <= 60 ? title : h1}
+  description={description}
+  path={path}
+  activeCategory="conversions"
+  schema={[
+    webApp({ name: h1, description, path, category: 'conversions', updated: entry.page.updated }),
+    breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Unit Converters', path: '/conversions/' }, { name: entry.page.name, path: `/${entry.page.slug}/` }, { name: `${cap(from.plural)} to ${to.plural}`, path }]),
+    faqPage(faqs),
+  ]}
+>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/conversions/">Unit Converters</a></li>
+      <li><a href={`/${entry.page.slug}/`}>{entry.page.name}</a></li>
+      <li aria-current="page">{cap(from.plural)} to {to.plural}</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>{h1}</h1>
+    <p class="lede">
+      {isTemp ? `Convert ${from.plural} (${from.symbol}) to ${to.plural} (${to.symbol}). ${fmtUnit(example)} ${from.symbol} equals ${fmtUnit(exampleOut)} ${to.symbol}.` : `One ${from.name} equals ${fmtUnit(one)} ${unitWord(to, one)}. Enter any value to convert ${from.plural} (${from.symbol}) to ${to.plural} (${to.symbol}).`}
+    </p>
+  </header>
+
+  <Calculator entry={entry} initial={{ from: fromId, to: toId, value: example }} />
+  <Ad slot="calc-below" />
+
+  <div class="content">
+    <article class="prose">
+      <section>
+        <h2>{cap(from.plural)} to {to.plural} formula</h2>
+        <div class="formula">{formula}</div>
+        <p>
+          {isTemp
+            ? `Example: ${fmtUnit(example)} ${from.symbol} converts to ${fmtUnit(exampleOut)} ${to.symbol}.`
+            : `Example: ${fmtUnit(example)} ${unitWord(from, example)} × ${fmtUnit(one)} = ${fmtUnit(exampleOut)} ${unitWord(to, exampleOut)}. To go the other way, one ${to.name} is ${fmtUnit(back)} ${unitWord(from, back)}.`}
+        </p>
+      </section>
+      <section>
+        <h2>{cap(from.plural)} to {to.plural} conversion table</h2>
+        <table>
+          <thead><tr><th>{cap(from.plural)} ({from.symbol})</th><th>{cap(to.plural)} ({to.symbol})</th></tr></thead>
+          <tbody>
+            {values.map((n) => <tr><td>{fmtUnit(n)} {from.symbol}</td><td>{fmtUnit(convert(group, n, fromId, toId))} {to.symbol}</td></tr>)}
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          {faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <p class="reviewed">Conversion factors follow NIST Special Publication 811. See the full <a href={`/${entry.page.slug}/`}>{entry.page.name.toLowerCase()}</a> for every unit.</p>
+    </article>
+    <aside class="aside">
+      <div>
+        <h2>Related conversions</h2>
+        <ul class="linklist">
+          {reverse && <li><a href={reverse}>{cap(to.plural)} to {from.plural}</a></li>}
+          {siblings.map(([, a, b]) => {
+            const A = group.units.find((x) => x.id === a)!;
+            const B = group.units.find((x) => x.id === b)!;
+            return a === toId && b === fromId ? null : <li><a href={`/convert/${pairSlug(group, a, b)}/`}>{cap(A.plural)} to {B.plural}</a></li>;
+          })}
+          <li><a href={`/${entry.page.slug}/`}>{entry.page.name} →</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</Layout>

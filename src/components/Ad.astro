@@ -1,0 +1,14 @@
+---
+// Renders nothing until adsenseClient is set in site.config.mjs. Height is reserved to avoid layout shift.
+import { SITE } from '../../site.config.mjs';
+interface Props { slot: string }
+const { slot } = Astro.props;
+---
+{
+  SITE.adsenseClient && (
+    <div class="ad">
+      <ins class="adsbygoogle" data-ad-client={SITE.adsenseClient} data-ad-slot={slot} data-ad-format="auto" data-full-width-responsive="true" />
+      <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  )
+}

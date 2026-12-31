@@ -1,0 +1,138 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Ad from '../components/Ad.astro';
+import { relatedTo } from '../lib/registry';
+import { breadcrumbs, faqPage, webApp } from '../lib/schema';
+
+const description = 'Free online scientific calculator with trig, logs, exponents, roots, factorials, memory and a history tape. Type with your keyboard or tap the keys.';
+const path = '/scientific-calculator/';
+const faqs = [
+  { q: 'How do I switch between degrees and radians?', a: 'Press the DEG key at the top left of the keypad. It toggles to RAD and back. Trig functions use whichever mode is showing, so sin(30) is 0.5 in degree mode and about −0.988 in radian mode.' },
+  { q: 'Does this calculator follow the order of operations?', a: 'Yes. It evaluates parentheses first, then exponents, then multiplication and division from left to right, then addition and subtraction. So 2 + 3 × 4 gives 14, not 20.' },
+  { q: 'How do I enter a power or a root?', a: 'Use the xʸ key or type ^ for powers: 2^10 gives 1,024. Use √ for a square root. For any other root, raise to a fraction: 27^(1/3) gives 3.' },
+  { q: 'What do log and ln mean?', a: 'log is the base-10 logarithm and ln is the natural logarithm, base e. log(1000) is 3 and ln(e) is 1. For another base, divide: log base 2 of 8 is log(8) ÷ log(2) = 3.' },
+  { q: 'How does the percent key work?', a: 'The % key divides the number before it by 100. So 200 × 15% gives 30, and 50 + 50 × 10% gives 55.' },
+  { q: 'Can I use my keyboard?', a: 'Yes. Type numbers, operators and function names such as sin(45) or sqrt(2) directly, press Enter for the answer and Esc to clear. You can also type pi, e and ans for the previous answer.' },
+];
+const related = relatedTo({ slug: 'scientific-calculator', category: 'math', related: ['percentage-calculator', 'fraction-calculator', 'exponent-calculator', 'log-calculator', 'square-root-calculator', 'scientific-notation-calculator'] });
+const keys: [string, string, string?, string?][] = [
+  // [label, key, class, aria-label]
+  ['DEG', 'mode', 'fn', 'Angle mode: degrees. Click to switch.'], ['sin', 'sin(', 'fn'], ['cos', 'cos(', 'fn'], ['tan', 'tan(', 'fn'], ['AC', 'ac', 'danger', 'Clear all'], ['⌫', 'del', 'danger', 'Delete'],
+  ['x²', '^2', 'fn', 'Squared'], ['sin⁻¹', 'asin(', 'fn', 'Inverse sine'], ['cos⁻¹', 'acos(', 'fn', 'Inverse cosine'], ['tan⁻¹', 'atan(', 'fn', 'Inverse tangent'], ['(', '(', 'op'], [')', ')', 'op'],
+  ['xʸ', '^', 'fn', 'Power'], ['√', 'sqrt(', 'fn', 'Square root'], ['7', '7'], ['8', '8'], ['9', '9'], ['÷', '÷', 'op', 'Divide'],
+  ['log', 'log(', 'fn', 'Log base 10'], ['ln', 'ln(', 'fn', 'Natural log'], ['4', '4'], ['5', '5'], ['6', '6'], ['×', '×', 'op', 'Multiply'],
+  ['π', 'π', 'fn', 'Pi'], ['e', 'e', 'fn', 'Euler’s number'], ['1', '1'], ['2', '2'], ['3', '3'], ['−', '−', 'op', 'Subtract'],
+  ['n!', '!', 'fn', 'Factorial'], ['%', '%', 'fn', 'Percent'], ['0', '0'], ['.', '.'], ['=', '=', 'eq', 'Equals'], ['+', '+', 'op', 'Add'],
+  ['MC', 'mc', 'mem', 'Memory clear'], ['MR', 'mr', 'mem', 'Memory recall'], ['M+', 'm+', 'mem', 'Add to memory'], ['M−', 'm-', 'mem', 'Subtract from memory'], ['Ans', 'ans', 'mem', 'Previous answer'], ['EXP', 'e', 'mem', 'Times ten to the power'],
+];
+keys[keys.length - 1][1] = '×10^';
+---
+
+<Layout
+  title="Scientific Calculator Online: Free, with History Tape"
+  description={description}
+  path={path}
+  activeCategory="math"
+  schema={[webApp({ name: 'Scientific Calculator', description, path, category: 'math', updated: '2026-12-30' }), breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Math Calculators', path: '/math/' }, { name: 'Scientific Calculator', path }]), faqPage(faqs)]}
+>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/math/">Math Calculators</a></li>
+      <li aria-current="page">Scientific Calculator</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>Scientific Calculator</h1>
+    <p class="lede">Trig, logs, powers, roots, factorials and memory, with a history tape that keeps every step. Tap the keys or type on your keyboard.</p>
+  </header>
+
+  <section class="sci" data-sci aria-label="Scientific calculator">
+    <div class="sci-main">
+      <div class="sci-screen">
+        <label class="vh" for="sci-input">Calculation</label>
+        <input id="sci-input" type="text" inputmode="none" autocomplete="off" spellcheck="false" placeholder="0" />
+        <div id="sci-preview" aria-live="polite"></div>
+      </div>
+      <div class="sci-keys">
+        {keys.map(([label, key, cls, aria]) => <button type="button" class={`key ${cls ?? ''}`} data-key={key} aria-label={aria}>{label}</button>)}
+      </div>
+    </div>
+    <div class="sci-side">
+      <div class="sec-head"><h2>History</h2><button type="button" class="btn btn-quiet" data-key="clear-tape">Clear</button></div>
+      <ol id="sci-tape"></ol>
+    </div>
+  </section>
+  <Ad slot="calc-below" />
+
+  <div class="content">
+    <article class="prose">
+      <section>
+        <h2>How to use the scientific calculator</h2>
+        <p>Build the whole calculation on one line, then press <strong>=</strong> or Enter. The answer preview under the line updates as you type, so you can catch a mistake before you commit. Every finished calculation is added to the history tape; click any line to drop its result back into a new calculation.</p>
+        <ul>
+          <li><strong>Functions</strong> open a parenthesis for you: press sin, type 30, close the parenthesis.</li>
+          <li><strong>Implied multiplication</strong> works: 2π, 3(4 + 1) and 2sin(30) are all understood.</li>
+          <li><strong>Ans</strong> holds the last answer. <strong>M+</strong>, <strong>M−</strong>, <strong>MR</strong> and <strong>MC</strong> add to, subtract from, recall and clear a separate memory.</li>
+          <li><strong>EXP</strong> enters scientific notation: 6.02 EXP 23 means 6.02 × 10²³.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Order of operations</h2>
+        <p>The calculator follows the standard order taught as PEMDAS: parentheses, exponents, multiplication and division (left to right), then addition and subtraction (left to right).</p>
+        <table>
+          <thead><tr><th>You enter</th><th>Result</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>2 + 3 × 4</td><td>14</td><td>Multiplication before addition</td></tr>
+            <tr><td>(2 + 3) × 4</td><td>20</td><td>Parentheses first</td></tr>
+            <tr><td>−3^2</td><td>−9</td><td>The power applies before the minus sign</td></tr>
+            <tr><td>(−3)^2</td><td>9</td><td>Parentheses make the base negative</td></tr>
+            <tr><td>2^3^2</td><td>512</td><td>Stacked powers work from the top down: 2^9</td></tr>
+            <tr><td>8 ÷ 2 × 4</td><td>16</td><td>Left to right for equal priority</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Function reference</h2>
+        <table>
+          <thead><tr><th>Key</th><th>Type</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td>sin, cos, tan</td><td>sin(30)</td><td>0.5 in DEG mode</td></tr>
+            <tr><td>sin⁻¹, cos⁻¹, tan⁻¹</td><td>asin(0.5)</td><td>30 in DEG mode</td></tr>
+            <tr><td>log</td><td>log(1000)</td><td>3</td></tr>
+            <tr><td>ln</td><td>ln(e)</td><td>1</td></tr>
+            <tr><td>√</td><td>sqrt(144)</td><td>12</td></tr>
+            <tr><td>xʸ</td><td>2^10</td><td>1,024</td></tr>
+            <tr><td>n!</td><td>5!</td><td>120</td></tr>
+            <tr><td>%</td><td>200 × 15%</td><td>30</td></tr>
+          </tbody>
+        </table>
+        <p>You can also type <code>abs()</code>, <code>cbrt()</code> and <code>exp()</code> from the keyboard.</p>
+      </section>
+      <section>
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          {faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <p class="reviewed">Last reviewed <time datetime="2026-12-30">December 30, 2026</time>. Results are shown to 12 significant digits.</p>
+    </article>
+    <aside class="aside">
+      <div>
+        <h2>Related calculators</h2>
+        <ul class="linklist">
+          {related.map((r) => <li><a href={`/${r.slug}/`}>{r.name}</a></li>)}
+          <li><a href="/math/">All math calculators →</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+  <script>
+    import '../scripts/scientific.ts';
+  </script>
+</Layout>

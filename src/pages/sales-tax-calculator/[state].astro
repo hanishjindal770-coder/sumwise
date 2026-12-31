@@ -1,0 +1,141 @@
+---
+// One page per state: /sales-tax-calculator/california/
+import Layout from '../../layouts/Layout.astro';
+import Calculator from '../../components/Calculator.astro';
+import Ad from '../../components/Ad.astro';
+import { BY_SLUG } from '../../lib/registry';
+import { STATE_SALES, slugifyState, type StateSales } from '../../lib/tax';
+import { breadcrumbs, faqPage, webApp } from '../../lib/schema';
+import { pct, usd } from '../../lib/format';
+import { stateSalesTaxMeta } from '../../data/us-data.json';
+
+export function getStaticPaths() {
+  return STATE_SALES.map((s) => ({ params: { state: slugifyState(s.state) }, props: { s } }));
+}
+interface Props { s: StateSales }
+const { s } = Astro.props;
+const entry = BY_SLUG['sales-tax-calculator'];
+const usAvg = stateSalesTaxMeta.populationWeightedUsAverageCombined;
+const ranked = [...STATE_SALES].sort((a, b) => b.combinedRate - a.combinedRate);
+const rank = ranked.findIndex((x) => x.abbr === s.abbr) + 1;
+const noState = s.stateRate === 0;
+const the = s.abbr === 'DC' ? 'the ' : '';
+const name = s.state;
+const path = `/sales-tax-calculator/${slugifyState(name)}/`;
+const title = `${name} Sales Tax Calculator (${pct(s.combinedRate)} Avg. Rate)`;
+const description = noState
+  ? `${name} has no statewide sales tax${s.avgLocalRate > 0 ? `, but local taxes average ${pct(s.avgLocalRate)}` : ''}. Calculate tax on any purchase and compare with other states.`
+  : `Calculate sales tax in ${the}${name}. The state rate is ${pct(s.stateRate, 3)} and local taxes average ${pct(s.avgLocalRate)}, for a combined ${pct(s.combinedRate)} on a typical purchase.`;
+const amounts = [10, 25, 50, 100, 250, 500, 1000, 5000, 25000];
+const vs = s.combinedRate > usAvg + 0.05 ? 'above' : s.combinedRate < usAvg - 0.05 ? 'below' : 'in line with';
+const faqs = [
+  {
+    q: `What is the sales tax rate in ${the}${name}?`,
+    a: noState
+      ? `${name} does not charge a statewide sales tax.${s.avgLocalRate > 0 ? ` Some local governments do, and those local taxes average ${pct(s.avgLocalRate)} across the state.` : ''}`
+      : `The ${name} state sales tax rate is ${pct(s.stateRate, 3)}. ${s.avgLocalRate > 0.005 ? `Cities and counties add local taxes that average ${pct(s.avgLocalRate)}, so the average combined rate is ${pct(s.combinedRate)}.` : `Local add-ons are minimal, so the combined rate is ${pct(s.combinedRate)}.`}`,
+  },
+  {
+    q: `How much is sales tax on $100 in ${the}${name}?`,
+    a: `At the average combined rate of ${pct(s.combinedRate)}, a $100 purchase carries ${usd(s.combinedRate)} of sales tax, for a total of ${usd(100 + s.combinedRate)}. At the state rate alone it is ${usd(s.stateRate)}.`,
+  },
+  {
+    q: `How does ${name} compare with other states?`,
+    a: `${name} ranks ${rank} of 51 (the 50 states plus DC) for average combined sales tax, ${vs} the US average of ${pct(usAvg)}.`,
+  },
+];
+---
+
+<Layout
+  title={title}
+  description={description}
+  path={path}
+  activeCategory="tax-pay"
+  schema={[
+    webApp({ name: `${name} Sales Tax Calculator`, description, path, category: 'tax-pay', updated: entry.page.updated }),
+    breadcrumbs([
+      { name: 'Home', path: '/' },
+      { name: 'Tax & Paycheck Calculators', path: '/tax-pay/' },
+      { name: 'Sales Tax Calculator', path: '/sales-tax-calculator/' },
+      { name, path },
+    ]),
+    faqPage(faqs),
+  ]}
+>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/tax-pay/">Tax & Paycheck Calculators</a></li>
+      <li><a href="/sales-tax-calculator/">Sales Tax Calculator</a></li>
+      <li aria-current="page">{name}</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>{name} Sales Tax Calculator</h1>
+    <p class="lede">
+      {noState
+        ? `${name} has no statewide sales tax.${s.avgLocalRate > 0 ? ` Local taxes average ${pct(s.avgLocalRate)}.` : ''} Use the calculator for any rate.`
+        : `Add ${name} sales tax to a price, or take it out of a total. The state rate is ${pct(s.stateRate, 3)} and the average combined rate with local taxes is ${pct(s.combinedRate)}.`}
+    </p>
+  </header>
+
+  <Calculator entry={entry} initial={{ state: s.abbr }} />
+  <Ad slot="calc-below" />
+
+  <div class="content">
+    <article class="prose">
+      <section>
+        <h2>{name} sales tax rates</h2>
+        <table>
+          <tbody>
+            <tr><th>State sales tax rate</th><td>{pct(s.stateRate, 3)}</td></tr>
+            <tr><th>Average local rate</th><td>{pct(s.avgLocalRate)}</td></tr>
+            <tr><th>Average combined rate</th><td>{pct(s.combinedRate)}</td></tr>
+            <tr><th>Rank among states and DC (1 = highest)</th><td>{rank} of 51</td></tr>
+            <tr><th>US average combined rate</th><td>{pct(usAvg)}</td></tr>
+          </tbody>
+        </table>
+        <p>
+          Rates are as of {new Date(stateSalesTaxMeta.ratesAsOf + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}, from the Tax Foundation. The local figure is a
+          population-weighted average, so the rate at a particular address can be higher or lower. Your receipt or the state revenue department’s rate lookup gives the exact figure.
+        </p>
+      </section>
+      <section>
+        <h2>Sales tax on common amounts in {the}{name}</h2>
+        <table>
+          <thead><tr><th>Price</th><th>Tax at {pct(s.combinedRate)}</th><th>Total</th>{!noState && s.avgLocalRate > 0.005 && <th>Tax at state rate only</th>}</tr></thead>
+          <tbody>
+            {amounts.map((a) => (
+              <tr>
+                <td>{usd(a, 0)}</td>
+                <td>{usd((a * s.combinedRate) / 100)}</td>
+                <td>{usd(a * (1 + s.combinedRate / 100))}</td>
+                {!noState && s.avgLocalRate > 0.005 && <td>{usd((a * s.stateRate) / 100)}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          {faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <p class="reviewed">Source: <a href="https://taxfoundation.org/data/all/state/sales-tax-rates/" rel="noopener nofollow" target="_blank">{stateSalesTaxMeta.report}</a>. See the main <a href="/sales-tax-calculator/">sales tax calculator</a> for how sales tax works.</p>
+    </article>
+    <aside class="aside" style="position:static">
+      <div>
+        <h2>Sales tax by state</h2>
+        <ul class="linklist">
+          {STATE_SALES.map((x) => <li><a href={`/sales-tax-calculator/${slugifyState(x.state)}/`} aria-current={x.abbr === s.abbr ? 'page' : undefined}>{x.state} <span style="color:var(--ink-3);float:right">{pct(x.combinedRate)}</span></a></li>)}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</Layout>

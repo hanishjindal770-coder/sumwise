@@ -1,0 +1,128 @@
+---
+// One page per common salary: /salary-to-hourly-calculator/60000-a-year/
+import Layout from '../../layouts/Layout.astro';
+import Calculator from '../../components/Calculator.astro';
+import Ad from '../../components/Ad.astro';
+import { BY_SLUG } from '../../lib/registry';
+import { breadcrumbs, faqPage, webApp } from '../../lib/schema';
+import { pct, usd, usd0 } from '../../lib/format';
+import { WAGES, SALARIES, afterTax } from '../../lib/pay-pages';
+
+export function getStaticPaths() {
+  return SALARIES.map((salary) => ({ params: { salary: `${salary}-a-year` }, props: { salary } }));
+}
+interface Props { salary: number }
+const { salary } = Astro.props;
+const entry = BY_SLUG['salary-to-hourly-calculator'];
+const hourly = salary / 2080;
+const t = afterTax(salary);
+const s = usd0(salary);
+const path = `/salary-to-hourly-calculator/${salary}-a-year/`;
+const title = `${s} a Year Is How Much an Hour? Before & After Tax`;
+const description = `${s} a year is ${usd(hourly)} an hour, ${usd0(salary / 12)} a month and ${usd0(salary / 26)} every two weeks. See take-home pay after 2027 federal taxes.`;
+const hoursTable = [30, 35, 37.5, 40, 45, 50, 60];
+const idx = SALARIES.indexOf(salary);
+const near = SALARIES.filter((_, i) => i !== idx && Math.abs(i - idx) <= 4);
+const closestWage = WAGES.reduce((a, b) => (Math.abs(b - hourly) < Math.abs(a - hourly) ? b : a));
+const faqs = [
+  { q: `How much is ${s} a year per hour?`, a: `${s} a year is ${usd(hourly)} an hour, based on a 40-hour week and 52 paid weeks (2,080 hours).` },
+  { q: `How much is ${s} a year per month?`, a: `${usd0(salary / 12)} a month before taxes. After federal income tax and Social Security and Medicare, a single filer takes home about ${usd0(t.net / 12)} a month.` },
+  { q: `How much is a ${s} salary biweekly?`, a: `${usd0(salary / 26)} every two weeks before taxes (26 paychecks a year), or about ${usd0(t.net / 26)} after federal taxes for a single filer.` },
+  { q: `How much is ${s} a year after taxes?`, a: `About ${usd0(t.net)} for a single filer in 2027 with the standard deduction: ${usd0(t.federal)} of federal income tax and ${usd0(t.fica)} of Social Security and Medicare come out. State income tax is extra.` },
+  { q: `What if I work more than 40 hours on a ${s} salary?`, a: `Your effective hourly rate falls. At 50 hours a week, ${s} works out to ${usd(salary / (50 * 52))} an hour.` },
+];
+---
+
+<Layout
+  title={title.length <= 62 ? title : `${s} a Year Is How Much an Hour?`}
+  description={description}
+  path={path}
+  activeCategory="tax-pay"
+  schema={[
+    webApp({ name: `${s} a Year to Hourly Calculator`, description, path, category: 'tax-pay', updated: entry.page.updated }),
+    breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Tax & Paycheck Calculators', path: '/tax-pay/' }, { name: 'Salary to Hourly Calculator', path: '/salary-to-hourly-calculator/' }, { name: `${s} a year`, path }]),
+    faqPage(faqs),
+  ]}
+>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/tax-pay/">Tax & Paycheck Calculators</a></li>
+      <li><a href="/salary-to-hourly-calculator/">Salary to Hourly Calculator</a></li>
+      <li aria-current="page">{s} a year</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>{s} a Year Is How Much an Hour?</h1>
+    <p class="lede">{s} a year is <strong>{usd(hourly)} an hour</strong> for a 40-hour week. That is {usd0(salary / 12)} a month, {usd0(salary / 26)} every two weeks and {usd0(salary / 52)} a week before taxes.</p>
+  </header>
+
+  <Calculator entry={entry} initial={{ salary }} />
+  <Ad slot="calc-below" />
+
+  <div class="content">
+    <article class="prose">
+      <section>
+        <h2>{s} a year by pay period</h2>
+        <table>
+          <thead><tr><th>Period</th><th>Before tax</th><th>After federal tax (estimate)</th></tr></thead>
+          <tbody>
+            <tr><td>Per year</td><td>{usd0(salary)}</td><td>{usd0(t.net)}</td></tr>
+            <tr><td>Per month</td><td>{usd0(salary / 12)}</td><td>{usd0(t.net / 12)}</td></tr>
+            <tr><td>Twice a month</td><td>{usd0(salary / 24)}</td><td>{usd0(t.net / 24)}</td></tr>
+            <tr><td>Every two weeks</td><td>{usd0(salary / 26)}</td><td>{usd0(t.net / 26)}</td></tr>
+            <tr><td>Per week</td><td>{usd0(salary / 52)}</td><td>{usd0(t.net / 52)}</td></tr>
+            <tr><td>Per 8-hour day</td><td>{usd0(salary / 260)}</td><td>{usd0(t.net / 260)}</td></tr>
+            <tr><td>Per hour</td><td>{usd(hourly)}</td><td>{usd(t.net / 2080)}</td></tr>
+          </tbody>
+        </table>
+        <p>The math: {s} ÷ 52 weeks ÷ 40 hours = {usd(hourly)}. A quick shortcut is to drop three zeros and halve the number: {(salary / 1000).toLocaleString('en-US')} ÷ 2 ≈ ${(salary / 2000).toLocaleString('en-US')} an hour.</p>
+      </section>
+      <section>
+        <h2>Take-home pay on {s} a year</h2>
+        <p>For a single filer in 2027 taking the {usd0(t.std)} standard deduction, with no other income, pre-tax deductions or state income tax:</p>
+        <table>
+          <tbody>
+            <tr><th>Gross annual pay</th><td>{usd0(salary)}</td></tr>
+            <tr><th>Federal income tax</th><td>−{usd0(t.federal)}</td></tr>
+            <tr><th>Social Security and Medicare</th><td>−{usd0(t.fica)}</td></tr>
+            <tr><th>Take-home pay</th><td><strong>{usd0(t.net)}</strong> ({pct((t.net / salary) * 100, 1)} of gross)</td></tr>
+          </tbody>
+        </table>
+        <p>Your top federal bracket at this income is {pct(t.marginal * 100, 0)}. For your own filing status, state and 401(k) contributions, use the <a href="/paycheck-calculator/">paycheck calculator</a>.</p>
+      </section>
+      <section>
+        <h2>Hourly rate at different hours per week</h2>
+        <table>
+          <thead><tr><th>Hours worked per week</th><th>Effective hourly rate</th></tr></thead>
+          <tbody>
+            {hoursTable.map((h) => <tr><td>{h}</td><td>{usd(salary / (h * 52))}</td></tr>)}
+          </tbody>
+        </table>
+        <p>Salaried pay does not change with hours, so every extra hour lowers what you earn per hour. This is the number to use when comparing a salaried offer with an hourly one.</p>
+      </section>
+      <section>
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          {faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <p class="reviewed">Tax estimates use 2027 IRS brackets. See the main <a href="/salary-to-hourly-calculator/">salary to hourly calculator</a> for any salary and schedule.</p>
+    </article>
+    <aside class="aside">
+      <div>
+        <h2>Nearby salaries</h2>
+        <ul class="linklist">
+          {near.map((n) => <li><a href={`/salary-to-hourly-calculator/${n}-a-year/`}>{usd0(n)} a year <span style="color:var(--ink-3);float:right">{usd(n / 2080)}/hr</span></a></li>)}
+          <li><a href={`/hourly-to-salary-calculator/${closestWage}-an-hour/`}>${closestWage} an hour as a salary</a></li>
+          <li><a href="/paycheck-calculator/">Paycheck calculator →</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</Layout>

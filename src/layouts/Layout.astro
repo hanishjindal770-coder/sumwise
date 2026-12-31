@@ -1,0 +1,166 @@
+---
+import '../styles/global.css';
+import fontUrl from '@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2?url';
+import { SITE } from '../../site.config.mjs';
+import { CATEGORIES } from '../lib/categories';
+import { LINKS } from '../lib/registry';
+
+interface Props {
+  /** Full <title>. */
+  title: string;
+  description: string;
+  /** Path with leading and trailing slash, e.g. '/mortgage-calculator/'. */
+  path: string;
+  /** JSON-LD objects for this page. */
+  schema?: object[];
+  activeCategory?: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  /** Bare page for iframes: no header or footer. */
+  embed?: boolean;
+}
+
+const { title, description, path, schema = [], activeCategory, noindex = false, ogType = 'website', embed = false } = Astro.props;
+const canonical = new URL(path, SITE.url).href;
+const ogImage = new URL('/og.png', SITE.url).href;
+const FOOTER = ['mortgage-calculator', 'paycheck-calculator', 'income-tax-calculator', 'loan-calculator', 'compound-interest-calculator', 'bmi-calculator', 'calorie-calculator', 'percentage-calculator', 'age-calculator', 'tip-calculator'];
+const popular = LINKS.filter((c) => FOOTER.includes(c.slug));
+
+const fontFace = `@font-face{font-family:'Public Sans Variable';font-style:normal;font-display:swap;font-weight:100 900;src:url(${fontUrl}) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}`;
+const themeBoot = `try{var t=localStorage.getItem('sw:theme');if(t)document.documentElement.dataset.theme=t}catch(e){}`;
+---
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+    {SITE.googleSiteVerification && <meta name="google-site-verification" content={SITE.googleSiteVerification} />}
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={SITE.locale} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="theme-color" content="#0d6b4a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
+    <style set:html={fontFace}></style>
+    <script is:inline set:html={themeBoot}></script>
+    {schema.map((s) => <script is:inline type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    {
+      SITE.gaId && (
+        <>
+          <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.gaId}`} />
+          <script is:inline set:html={`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${SITE.gaId}');`} />
+        </>
+      )
+    }
+    {SITE.adsenseClient && !embed && <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`} crossorigin="anonymous" />}
+  </head>
+  <body class={embed ? 'embed' : undefined}>
+    {
+      !embed && (
+        <>
+          <a class="skip" href="#main">Skip to content</a>
+          <header class="site-head">
+            <div class="wrap head-row">
+              <a class="brand" href="/" aria-label={`${SITE.name} home`}>
+                <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+                  <rect class="mark-bg" width="26" height="26" rx="6" />
+                  <path class="mark-fg" d="M7.5 10.25h11M7.5 15.75h11" stroke-width="2.6" stroke-linecap="round" />
+                </svg>
+                {SITE.name}
+              </a>
+              <button type="button" class="search-open" data-search-open aria-label="Search calculators">
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M10.6 10.6L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+                <span>Search calculators</span>
+                <kbd>/</kbd>
+              </button>
+              <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch between light and dark theme">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="6.25" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M9 2.75a6.25 6.25 0 000 12.5z" fill="currentColor" /></svg>
+              </button>
+            </div>
+            <nav class="cat-nav" aria-label="Calculator categories">
+              <div class="wrap">
+                <ul>
+                  {CATEGORIES.map((c) => (
+                    <li><a href={`/${c.id}/`} aria-current={activeCategory === c.id ? 'page' : undefined}>{c.nav}</a></li>
+                  ))}
+                </ul>
+              </div>
+            </nav>
+          </header>
+        </>
+      )
+    }
+
+    <main id="main" class={embed ? undefined : 'wrap'}>
+      <slot />
+    </main>
+
+    {
+      !embed && (
+        <footer class="site-foot">
+          <div class="wrap">
+            <div class="foot-grid">
+              <div>
+                <h2>Categories</h2>
+                <ul>
+                  {CATEGORIES.map((c) => <li><a href={`/${c.id}/`}>{c.name}</a></li>)}
+                </ul>
+              </div>
+              <div>
+                <h2>Most used</h2>
+                <ul>
+                  {popular.map((c) => <li><a href={`/${c.slug}/`}>{c.name}</a></li>)}
+                </ul>
+              </div>
+              <div>
+                <h2>{SITE.name}</h2>
+                <ul>
+                  <li><a href="/about/">About</a></li>
+                  <li><a href="/methodology/">How we build calculators</a></li>
+                  <li><a href="/all-calculators/">All calculators A to Z</a></li>
+                  <li><a href="/contact/">Contact</a></li>
+                  <li><a href="/privacy/">Privacy policy</a></li>
+                  <li><a href="/terms/">Terms of use</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="foot-note">
+              <p>
+                {SITE.name} calculators give estimates for planning and education. They are not financial, tax, legal or medical advice. Check important
+                decisions with a qualified professional.
+              </p>
+              <p>© {new Date().getFullYear()} {SITE.name}. Calculations run in your browser; the numbers you enter are never sent to us.</p>
+            </div>
+          </div>
+        </footer>
+        <dialog id="search-dialog" aria-label="Search calculators">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M10.6 10.6L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+            <input type="search" placeholder="Search calculators, e.g. mortgage, BMI, percent" aria-label="Search calculators" autocomplete="off" spellcheck="false" />
+            <kbd>Esc</kbd>
+          </div>
+          <ul class="search-results" role="listbox"></ul>
+        </dialog>
+      )
+    }
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    {!embed && <script>import '../scripts/site.ts';</script>}
+  </body>
+</html>

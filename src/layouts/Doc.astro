@@ -1,0 +1,23 @@
+---
+// Simple text page (about, privacy, terms...).
+import Layout from './Layout.astro';
+import { SITE } from '../../site.config.mjs';
+import { breadcrumbs } from '../lib/schema';
+interface Props { title: string; description: string; path: string; heading: string; lede?: string; noindex?: boolean }
+const { title, description, path, heading, lede, noindex } = Astro.props;
+---
+<Layout title={`${title} | ${SITE.name}`} description={description} path={path} noindex={noindex} schema={[breadcrumbs([{ name: 'Home', path: '/' }, { name: heading, path }])]}>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">{heading}</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>{heading}</h1>
+    {lede && <p class="lede">{lede}</p>}
+  </header>
+  <article class="prose doc">
+    <slot />
+  </article>
+</Layout>

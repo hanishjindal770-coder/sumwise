@@ -1,0 +1,50 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { SITE } from '../../site.config.mjs';
+const ads = !!SITE.adsenseClient;
+const analytics = !!SITE.gaId;
+---
+<Doc title="Privacy Policy" heading="Privacy policy" path="/privacy/" description={`How ${SITE.name} handles your data: calculator inputs stay in your browser, and what cookies and third-party services the site uses.`} lede="The short version: the numbers you type into our calculators stay on your device.">
+  <p class="reviewed">Effective December 30, 2026.</p>
+  <section>
+    <h2>Calculator inputs</h2>
+    <p>All calculations run in your web browser. The values you enter are not transmitted to our servers and we cannot see them.</p>
+    <p>If you use <strong>Copy link</strong>, your inputs are placed in the link itself so that the page can reopen with the same numbers. Anyone you send that link to can see those inputs, so share it only with people you want to see them.</p>
+  </section>
+  <section>
+    <h2>Data stored in your browser</h2>
+    <p>Some features save data in your browser’s local storage, on your device only: saved scenarios for comparison, calculators you have pinned or used recently, the scientific calculator’s history, and your light or dark theme choice. You can erase all of it at any time by clearing site data in your browser settings.</p>
+  </section>
+  <section>
+    <h2>Server logs</h2>
+    <p>Like every website, our hosting provider records standard technical information when a page is requested, such as IP address, browser type, the page requested and the time. This is used to keep the site running and secure.</p>
+  </section>
+  {analytics && (
+    <section>
+      <h2>Analytics</h2>
+      <p>We use Google Analytics to understand which pages are used and how the site performs. It collects information such as pages viewed, approximate location, device and browser, using cookies. It does not receive the values you type into calculators. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener nofollow">Google Analytics opt-out add-on</a>.</p>
+    </section>
+  )}
+  {ads && (
+    <section>
+      <h2>Advertising</h2>
+      <p>This site is supported by advertising served by Google AdSense. Google and its partners use cookies to serve ads based on your prior visits to this and other websites. You can opt out of personalized advertising at <a href="https://adssettings.google.com" rel="noopener nofollow">Google Ads Settings</a> or <a href="https://www.aboutads.info/choices/" rel="noopener nofollow">aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener nofollow">how Google uses information from sites that use its services</a>.</p>
+    </section>
+  )}
+  <section>
+    <h2>Embedded calculators</h2>
+    <p>Our calculators can be embedded on other websites. An embedded calculator works the same way: inputs stay in the browser. The website that embeds it has its own privacy policy.</p>
+  </section>
+  <section>
+    <h2>Children</h2>
+    <p>The site is intended for a general audience and does not knowingly collect personal information from children under 13.</p>
+  </section>
+  <section>
+    <h2>Your choices and rights</h2>
+    <p>Depending on where you live, you may have rights to access, delete or limit the use of personal information. Because we do not hold accounts or calculator inputs, there is usually nothing tied to you for us to provide. For any privacy question, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </section>
+  <section>
+    <h2>Changes</h2>
+    <p>If this policy changes, we will update this page and the effective date above.</p>
+  </section>
+</Doc>

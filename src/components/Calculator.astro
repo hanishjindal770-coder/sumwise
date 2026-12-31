@@ -1,0 +1,66 @@
+---
+// The interactive calculator: form on the left, live results on the right.
+// Results are rendered at build time with the default inputs, then kept live by src/scripts/calc.ts.
+import type { Entry } from '../lib/registry';
+import { defaultValues, evaluate } from '../lib/engine';
+import { renderFields, renderResult, renderSteps, renderTable, renderWhatIf } from '../lib/render';
+
+import type { Values } from '../lib/types';
+
+interface Props {
+  entry: Entry;
+  embed?: boolean;
+  /** Starting values that replace the calculator's own defaults on this page (e.g. a preselected state). */
+  initial?: Values;
+}
+const { entry, embed = false, initial } = Astro.props;
+const { calc, page } = entry;
+const values = { ...defaultValues(calc.fields), ...initial };
+const { result, whatIf } = evaluate(calc, values);
+const ok = !('error' in result);
+---
+
+<section class="calc" data-calc={page.slug} data-name={page.name} data-initial={initial ? JSON.stringify(initial) : undefined} aria-label={page.name}>
+  <form novalidate autocomplete="off">
+    <Fragment set:html={renderFields(calc.fields, values)} />
+    <div class="form-foot">
+      <span>Tip: type 350k, 1.2m or 1200*12</span>
+      <button type="button" class="btn btn-quiet" data-act="reset">Reset</button>
+    </div>
+  </form>
+  <div class="calc-out" aria-live="polite" set:html={renderResult(result)} />
+</section>
+
+{
+  !embed && (
+    <div class="actions">
+{!calc.noSave && (
+      <button type="button" class="btn btn-primary" data-act="save">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        Save to compare
+      </button>
+      )}
+      <button type="button" class="btn" data-act="share">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M6.5 9.5l3-3M7 4.5l1-1a2.8 2.8 0 014 4l-1 1M9 11.500l-1 1a2.8 2.8 0 01-4-4l1-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+        Copy link <span class="opt">with my numbers</span>
+      </button>
+      <button type="button" class="btn" data-act="copy-result">Copy result</button>
+      <button type="button" class="btn" data-act="print">Print</button>
+      <span class="spacer" />
+      <button type="button" class="btn" data-act="embed">Embed</button>
+      <button type="button" class="btn" data-act="pin" aria-pressed="false" title="Keep this calculator on your home page">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5h8v11l-4-2.6-4 2.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" /></svg>
+        <span>Pin</span>
+      </button>
+    </div>
+  )
+}
+
+{!embed && <div id="whatif" class="block" set:html={ok ? renderWhatIf(whatIf, result.primary.label) : ''} />}
+{!embed && <div id="scenarios" class="block" />}
+{!embed && <div id="steps" class="block" set:html={ok ? renderSteps(result.steps) : ''} />}
+<div id="table" class="block" set:html={ok ? renderTable(result.table, false) : ''} />
+
+<script>
+  import '../scripts/calc.ts';
+</script>

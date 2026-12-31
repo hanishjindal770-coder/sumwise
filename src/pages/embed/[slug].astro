@@ -1,0 +1,19 @@
+---
+// Bare calculator for use in an <iframe> on other websites. Not indexed; credits link back to the full page.
+import Layout from '../../layouts/Layout.astro';
+import Calculator from '../../components/Calculator.astro';
+import { SITE } from '../../../site.config.mjs';
+import { CALCS, type Entry } from '../../lib/registry';
+
+export function getStaticPaths() {
+  return CALCS.map((entry) => ({ params: { slug: entry.page.slug }, props: { entry } }));
+}
+interface Props { entry: Entry }
+const { entry } = Astro.props;
+const { page } = entry;
+---
+
+<Layout title={page.name} description={page.description} path={`/${page.slug}/`} noindex embed>
+  <Calculator entry={entry} embed />
+  <p class="embed-credit"><a href={new URL(`/${page.slug}/`, SITE.url).href} target="_blank" rel="noopener">{page.name}</a> by {SITE.name}</p>
+</Layout>

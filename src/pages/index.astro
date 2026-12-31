@@ -1,0 +1,63 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE } from '../../site.config.mjs';
+import { LINKS, linksIn } from '../lib/registry';
+import { CATEGORIES } from '../lib/categories';
+import { organization, website } from '../lib/schema';
+
+const popular = LINKS.filter((c) => c.popular);
+---
+
+<Layout title={`${SITE.name}: Free Online Calculators for Money, Health & Math`} description={SITE.description} path="/" schema={[organization(), website()]}>
+  <section class="hero">
+    <h1>Free calculators that show their work</h1>
+    <p class="lede">
+      {LINKS.length} calculators for money, health, math and everyday life. Every answer comes with the math behind it, and nothing you type leaves your browser.
+    </p>
+    <button type="button" class="hero-search" data-search-open>
+      <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.75" fill="none" stroke="currentColor" stroke-width="1.6" /><path d="M10.6 10.6L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      What do you want to calculate?
+      <kbd>/</kbd>
+    </button>
+    <ul class="facts">
+      <li>No sign-up</li>
+      <li>Updated for 2027 tax figures</li>
+      <li>Save and compare scenarios</li>
+      <li>Share a link with your numbers</li>
+    </ul>
+  </section>
+
+  <section class="home-sec" id="mine" hidden>
+    <h2>Your calculators</h2>
+    <div class="pins"></div>
+  </section>
+
+  <section class="home-sec">
+    <h2>Most used</h2>
+    <ul class="popular">
+      {popular.map((c) => (
+        <li>
+          <a href={`/${c.slug}/`}>
+            <strong>{c.name}</strong>
+            <span>{c.intro}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {CATEGORIES.map((cat) => {
+    const list = linksIn(cat.id);
+    return list.length ? (
+      <section class="directory">
+        <div>
+          <h2><a href={`/${cat.id}/`}>{cat.name}</a></h2>
+          <p class="dir-sub">{cat.intro.split('. ')[0].replace(/\.$/, '')}.</p>
+        </div>
+        <ul class="dir-links">
+          {list.map((c) => <li><a href={`/${c.slug}/`}>{c.name}</a></li>)}
+        </ul>
+      </section>
+    ) : null;
+  })}
+</Layout>

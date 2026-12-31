@@ -1,0 +1,35 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { SITE } from '../../site.config.mjs';
+---
+<Doc title="Terms of Use" heading="Terms of use" path="/terms/" description={`Terms for using ${SITE.name}: the calculators provide estimates for information only and are not professional advice.`} lede="By using this site you agree to these terms.">
+  <p class="reviewed">Effective December 30, 2026.</p>
+  <section>
+    <h2>Estimates, not advice</h2>
+    <p>{SITE.name} provides calculators and explanatory content for general information and education. Results are estimates based on the values you enter and on simplifying assumptions. Nothing on this site is financial, investment, tax, legal, medical or other professional advice. Consult a qualified professional before making decisions based on a result.</p>
+  </section>
+  <section>
+    <h2>Accuracy</h2>
+    <p>We work to keep the calculators and figures accurate and current, but we do not guarantee that they are free of errors or suitable for your particular purpose. Tax laws, rates and limits change. Verify important figures against official sources.</p>
+  </section>
+  <section>
+    <h2>Health content</h2>
+    <p>Health and fitness calculators use published population formulas and are not a substitute for diagnosis or treatment by a healthcare provider. If you have a medical concern, contact a healthcare professional. In an emergency call 911.</p>
+  </section>
+  <section>
+    <h2>Use of the site</h2>
+    <p>You may use the calculators for personal or business purposes and embed them on your own website using the embed code provided, with the credit link intact. You may not copy the site wholesale, remove credits from embedded calculators, or use automated means to overload the service.</p>
+  </section>
+  <section>
+    <h2>Limitation of liability</h2>
+    <p>The site is provided “as is”, without warranties of any kind. To the fullest extent permitted by law, {SITE.name} and its operators are not liable for any loss or damage arising from the use of, or reliance on, the site or its results.</p>
+  </section>
+  <section>
+    <h2>Third-party links and advertising</h2>
+    <p>The site may link to third-party websites and display third-party advertising. We are not responsible for their content, products or practices.</p>
+  </section>
+  <section>
+    <h2>Changes and contact</h2>
+    <p>We may update these terms; the effective date above shows the latest version. Questions: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </section>
+</Doc>

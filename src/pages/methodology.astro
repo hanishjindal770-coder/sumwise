@@ -1,0 +1,33 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { SITE } from '../../site.config.mjs';
+---
+<Doc title="How We Build and Check Our Calculators" heading="How we build and check our calculators" path="/methodology/" description={`How ${SITE.name} sources formulas and tax figures, tests every calculator, rounds results and handles corrections.`} lede="A calculator is only useful if you can trust it. This page explains where our formulas and figures come from and how we test them.">
+  <section>
+    <h2>Sources</h2>
+    <ul>
+      <li><strong>Tax figures</strong> come from IRS revenue procedures and publications: brackets, standard deductions, capital gains thresholds, contribution limits and credit amounts for each tax year. Social Security figures come from the Social Security Administration.</li>
+      <li><strong>State tax rates</strong> come from the Tax Foundation’s published tables, with the date of the table shown on the page.</li>
+      <li><strong>Finance formulas</strong> are the standard time-value-of-money and amortization formulas used by lenders.</li>
+      <li><strong>Health formulas</strong> are published, named equations such as Mifflin-St Jeor for metabolic rate and the US Navy method for body fat. Each health page names the formula it uses and links to the source.</li>
+      <li><strong>Unit conversions</strong> use the exact factors in NIST Special Publication 811.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Testing</h2>
+    <p>Before a calculator is published, its results are compared with examples worked by hand and with published reference values. The worked example on each page uses the calculator’s own default inputs, so the numbers in the text and the numbers on screen must agree.</p>
+    <p>An automated check then runs every calculator with its defaults and with every option of every menu, and fails the release if any result is missing or not a number.</p>
+  </section>
+  <section>
+    <h2>Rounding</h2>
+    <p>Calculations are carried out at full precision and rounded only for display. Money is shown to the cent, or to the dollar for large totals. Because lenders and payroll systems round at each step, your statement can differ from our figure by a few cents.</p>
+  </section>
+  <section>
+    <h2>What the calculators cannot do</h2>
+    <p>The tools estimate. A tax calculator cannot see every credit and deduction on your return, a mortgage calculator cannot know your lender’s fees, and a health calculator cannot examine you. Where a result depends on a simplification, the page says so.</p>
+  </section>
+  <section>
+    <h2>Updates and corrections</h2>
+    <p>Each page shows the date it was last reviewed. Tax pages are updated when the IRS publishes new figures, normally each autumn for the following year. If you find an error, <a href="/contact/">contact us</a> with the inputs you used and the result you expected. We fix confirmed errors promptly and update the review date.</p>
+  </section>
+</Doc>

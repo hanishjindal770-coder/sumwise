@@ -1,0 +1,26 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { SITE } from '../../site.config.mjs';
+---
+<Doc title="Contact" heading="Contact us" path="/contact/" description={`Contact ${SITE.name} to report an error, suggest a calculator or ask about embedding our tools on your site.`} lede="We read every message. Reports of wrong results go to the front of the queue.">
+  <section>
+    <h2>Email</h2>
+    <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+  </section>
+  <section>
+    <h2>Reporting a wrong result</h2>
+    <p>Please include:</p>
+    <ul>
+      <li>The calculator you used. The fastest way is to press <strong>Copy link</strong> under the calculator and paste the link, which carries your inputs.</li>
+      <li>The result you expected, and where that figure comes from if you can.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Suggest a calculator</h2>
+    <p>Tell us what you need to work out and how you would use it. Many of our tools started as a reader request.</p>
+  </section>
+  <section>
+    <h2>Using our calculators on your site</h2>
+    <p>Every calculator has an <strong>Embed</strong> button that gives you a snippet to paste into your page. It is free to use with the credit link left in place.</p>
+  </section>
+</Doc>

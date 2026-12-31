@@ -1,0 +1,30 @@
+---
+import Doc from '../layouts/Doc.astro';
+import { SITE } from '../../site.config.mjs';
+import { LINKS } from '../lib/registry';
+---
+<Doc title="About" heading={`About ${SITE.name}`} path="/about/" description={`${SITE.name} is a free collection of ${LINKS.length} calculators for money, health, math and everyday life that show the math behind every answer.`} lede={`${SITE.name} is a free set of ${LINKS.length} calculators built for people in the United States. Each one shows the working behind the answer so you can check it yourself.`}>
+  <section>
+    <h2>What makes these calculators different</h2>
+    <ul>
+      <li><strong>The math is shown.</strong> Every result comes with the steps, using your own numbers, and the formula is printed on the page.</li>
+      <li><strong>Compare before you decide.</strong> Save a result, change the inputs and see up to four scenarios side by side.</li>
+      <li><strong>Share your exact numbers.</strong> “Copy link” creates a link that reopens the calculator with your inputs filled in.</li>
+      <li><strong>Private.</strong> Calculations run in your browser. What you type is not sent to us and we have no accounts or sign-ups.</li>
+      <li><strong>Current figures.</strong> Tax brackets, contribution limits and rates are taken from primary sources such as the IRS and updated when they change.</li>
+      <li><strong>Free to embed.</strong> Any calculator can be added to your own website with the Embed button.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>How we check our work</h2>
+    <p>Each calculator is tested against hand-worked examples and published figures before it goes live, and an automated check runs every calculator with every option on each release. Read more on our <a href="/methodology/">methodology page</a>.</p>
+  </section>
+  <section>
+    <h2>A note on advice</h2>
+    <p>The calculators give estimates for planning and learning. They are not financial, tax, legal or medical advice, and they cannot know the details of your situation. For decisions that matter, talk to a qualified professional.</p>
+  </section>
+  <section>
+    <h2>Get in touch</h2>
+    <p>Found a mistake or want a calculator we do not have yet? <a href="/contact/">Tell us</a>. Corrections are our highest priority.</p>
+  </section>
+</Doc>

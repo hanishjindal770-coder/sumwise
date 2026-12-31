@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { SITE } from '../../site.config.mjs';
+import { LINKS } from '../lib/registry';
+import { CATEGORY_BY_ID } from '../lib/categories';
+import { breadcrumbs, itemList } from '../lib/schema';
+
+const letters = [...new Set(LINKS.map((l) => (/\d/.test(l.name[0]) ? '#' : l.name[0].toUpperCase())))].sort();
+const byLetter = (ch: string) => LINKS.filter((l) => (/\d/.test(l.name[0]) ? '#' : l.name[0].toUpperCase()) === ch);
+---
+<Layout title={`All Calculators A to Z | ${SITE.name}`} description={`Browse all ${LINKS.length} free calculators on ${SITE.name} in alphabetical order: finance, tax, health, math, date, home and conversion tools.`} path="/all-calculators/" schema={[breadcrumbs([{ name: 'Home', path: '/' }, { name: 'All calculators', path: '/all-calculators/' }]), itemList(LINKS.map((l) => ({ name: l.name, path: `/${l.slug}/` })))]}>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">All calculators</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>All calculators A to Z</h1>
+    <p class="lede">{LINKS.length} free calculators in alphabetical order. Press <kbd>/</kbd> anywhere on the site to search.</p>
+  </header>
+  {letters.map((ch) => (
+    <section class="directory">
+      <h2>{ch}</h2>
+      <ul class="dir-links">
+        {byLetter(ch).map((l) => <li><a href={`/${l.slug}/`}>{l.name}</a> <span style="color:var(--ink-3);font-size:13px">{CATEGORY_BY_ID[l.category].nav}</span></li>)}
+      </ul>
+    </section>
+  ))}
+</Layout>

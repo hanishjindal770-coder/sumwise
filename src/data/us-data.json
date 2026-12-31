@@ -1,0 +1,1609 @@
+{
+ "generatedOn": "2026-12-30",
+ "federal": {
+  "2026": {
+   "source": "Rev. Proc. 2025-32",
+   "brackets": {
+    "single": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 12400
+     },
+     {
+      "rate": 0.22,
+      "from": 50400
+     },
+     {
+      "rate": 0.24,
+      "from": 105700
+     },
+     {
+      "rate": 0.32,
+      "from": 201775
+     },
+     {
+      "rate": 0.35,
+      "from": 256225
+     },
+     {
+      "rate": 0.37,
+      "from": 640600
+     }
+    ],
+    "mfj": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 24800
+     },
+     {
+      "rate": 0.22,
+      "from": 100800
+     },
+     {
+      "rate": 0.24,
+      "from": 211400
+     },
+     {
+      "rate": 0.32,
+      "from": 403550
+     },
+     {
+      "rate": 0.35,
+      "from": 512450
+     },
+     {
+      "rate": 0.37,
+      "from": 768700
+     }
+    ],
+    "mfs": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 12400
+     },
+     {
+      "rate": 0.22,
+      "from": 50400
+     },
+     {
+      "rate": 0.24,
+      "from": 105700
+     },
+     {
+      "rate": 0.32,
+      "from": 201775
+     },
+     {
+      "rate": 0.35,
+      "from": 256225
+     },
+     {
+      "rate": 0.37,
+      "from": 384350
+     }
+    ],
+    "hoh": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 17700
+     },
+     {
+      "rate": 0.22,
+      "from": 67450
+     },
+     {
+      "rate": 0.24,
+      "from": 105700
+     },
+     {
+      "rate": 0.32,
+      "from": 201750
+     },
+     {
+      "rate": 0.35,
+      "from": 256200
+     },
+     {
+      "rate": 0.37,
+      "from": 640600
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 16100,
+    "mfj": 32200,
+    "mfs": 16100,
+    "hoh": 24150,
+    "additional65Single": 2050,
+    "additional65Married": 1650,
+    "dependentMinimum": 1350,
+    "seniorDeduction": 6000,
+    "seniorDeductionDetail": {
+     "amountPerEligiblePerson": 6000,
+     "amountMfjBothEligible": 12000,
+     "yearsInEffect": "2025-2028",
+     "magiPhaseOutStart": {
+      "single": 75000,
+      "mfj": 150000
+     },
+     "phaseOutRate": null,
+     "note": "Not inflation-indexed; on top of the additional 65+ standard deduction; available to itemizers too."
+    }
+   },
+   "ltcg": {
+    "single": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 49450
+     },
+     {
+      "rate": 0.2,
+      "from": 545500
+     }
+    ],
+    "mfj": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 98900
+     },
+     {
+      "rate": 0.2,
+      "from": 613700
+     }
+    ],
+    "mfs": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 49450
+     },
+     {
+      "rate": 0.2,
+      "from": 306850
+     }
+    ],
+    "hoh": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 66200
+     },
+     {
+      "rate": 0.2,
+      "from": 579600
+     }
+    ]
+   },
+   "fica": {
+    "ssRate": 0.062,
+    "ssWageBase": 184500,
+    "medicareRate": 0.0145,
+    "addlMedicareRate": 0.009,
+    "addlMedicareThreshold": {
+     "single": 200000,
+     "mfj": 250000,
+     "mfs": 125000,
+     "hoh": 200000
+    },
+    "selfEmploymentRate": 0.153,
+    "selfEmploymentSsRate": 0.124,
+    "selfEmploymentMedicareRate": 0.029,
+    "maxEmployeeSsTax": 11439
+   },
+   "limits": {
+    "k401Employee": 24500,
+    "k401CatchUp50": 8000,
+    "k401CatchUp60to63": 11250,
+    "iraLimit": 7500,
+    "iraCatchUp50": 1100,
+    "hsaSelf": 4400,
+    "hsaFamily": 8750,
+    "hsaCatchUp55": null,
+    "rothIraPhaseOut": {
+     "single": [
+      153000,
+      168000
+     ],
+     "hoh": [
+      153000,
+      168000
+     ],
+     "mfj": [
+      242000,
+      252000
+     ],
+     "mfs": [
+      0,
+      10000
+     ]
+    },
+    "traditionalIraDeductionPhaseOutCovered": {
+     "single": [
+      81000,
+      91000
+     ],
+     "mfj": [
+      129000,
+      149000
+     ],
+     "mfjSpouseCovered": [
+      242000,
+      252000
+     ],
+     "mfs": [
+      0,
+      10000
+     ]
+    }
+   },
+   "childTaxCredit": 2200,
+   "childTaxCreditRefundableMax": 1700,
+   "mileageRate": 0.725,
+   "mileageRateDetail": {
+    "janToJun": 0.725,
+    "julToDec": 0.76,
+    "note": "IRS made a midyear increase: 72.5 cents/mile Jan 1-Jun 30, 2026; 76 cents/mile Jul 1-Dec 31, 2026."
+   }
+  },
+  "2027": {
+   "source": "Rev. Proc. 2026-35 (released Nov 5, 2026)",
+   "brackets": {
+    "single": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 12800
+     },
+     {
+      "rate": 0.22,
+      "from": 52025
+     },
+     {
+      "rate": 0.24,
+      "from": 109125
+     },
+     {
+      "rate": 0.32,
+      "from": 208325
+     },
+     {
+      "rate": 0.35,
+      "from": 264550
+     },
+     {
+      "rate": 0.37,
+      "from": 661375
+     }
+    ],
+    "mfj": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 25600
+     },
+     {
+      "rate": 0.22,
+      "from": 104050
+     },
+     {
+      "rate": 0.24,
+      "from": 218250
+     },
+     {
+      "rate": 0.32,
+      "from": 416650
+     },
+     {
+      "rate": 0.35,
+      "from": 529100
+     },
+     {
+      "rate": 0.37,
+      "from": 793650
+     }
+    ],
+    "mfs": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 12800
+     },
+     {
+      "rate": 0.22,
+      "from": 52025
+     },
+     {
+      "rate": 0.24,
+      "from": 109125
+     },
+     {
+      "rate": 0.32,
+      "from": 208325
+     },
+     {
+      "rate": 0.35,
+      "from": 264550
+     },
+     {
+      "rate": 0.37,
+      "from": 396825
+     }
+    ],
+    "hoh": [
+     {
+      "rate": 0.1,
+      "from": 0
+     },
+     {
+      "rate": 0.12,
+      "from": 18250
+     },
+     {
+      "rate": 0.22,
+      "from": 69650
+     },
+     {
+      "rate": 0.24,
+      "from": 109100
+     },
+     {
+      "rate": 0.32,
+      "from": 208300
+     },
+     {
+      "rate": 0.35,
+      "from": 264550
+     },
+     {
+      "rate": 0.37,
+      "from": 661350
+     }
+    ]
+   },
+   "standardDeduction": {
+    "single": 16600,
+    "mfj": 33200,
+    "mfs": 16600,
+    "hoh": 24925,
+    "additional65Single": 2100,
+    "additional65Married": 1700,
+    "dependentMinimum": 1400,
+    "seniorDeduction": 6000,
+    "seniorDeductionDetail": {
+     "amountPerEligiblePerson": 6000,
+     "amountMfjBothEligible": 12000,
+     "yearsInEffect": "2025-2028",
+     "magiPhaseOutStart": {
+      "single": 75000,
+      "mfj": 150000
+     },
+     "phaseOutRate": null,
+     "note": "Not inflation-indexed; on top of the additional 65+ standard deduction; available to itemizers too."
+    }
+   },
+   "ltcg": {
+    "single": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 51050
+     },
+     {
+      "rate": 0.2,
+      "from": 563200
+     }
+    ],
+    "mfj": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 102100
+     },
+     {
+      "rate": 0.2,
+      "from": 633600
+     }
+    ],
+    "mfs": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 51050
+     },
+     {
+      "rate": 0.2,
+      "from": 316800
+     }
+    ],
+    "hoh": [
+     {
+      "rate": 0,
+      "from": 0
+     },
+     {
+      "rate": 0.15,
+      "from": 68350
+     },
+     {
+      "rate": 0.2,
+      "from": 598400
+     }
+    ]
+   },
+   "fica": {
+    "ssRate": 0.062,
+    "ssWageBase": 192300,
+    "medicareRate": 0.0145,
+    "addlMedicareRate": 0.009,
+    "addlMedicareThreshold": {
+     "single": 200000,
+     "mfj": 250000,
+     "mfs": 125000,
+     "hoh": 200000
+    },
+    "selfEmploymentRate": 0.153,
+    "selfEmploymentSsRate": 0.124,
+    "selfEmploymentMedicareRate": 0.029,
+    "maxEmployeeSsTax": 11922.6
+   },
+   "limits": {
+    "k401Employee": 25500,
+    "k401CatchUp50": 8500,
+    "k401CatchUp60to63": 11750,
+    "iraLimit": 7500,
+    "iraCatchUp50": 1100,
+    "hsaSelf": 4500,
+    "hsaFamily": 9000,
+    "hsaCatchUp55": 1000,
+    "rothIraPhaseOut": {
+     "single": [
+      158000,
+      173000
+     ],
+     "hoh": [
+      158000,
+      173000
+     ],
+     "mfj": [
+      250000,
+      260000
+     ],
+     "mfs": [
+      0,
+      10000
+     ]
+    },
+    "traditionalIraDeductionPhaseOutCovered": {
+     "single": [
+      83000,
+      93000
+     ],
+     "mfj": [
+      133000,
+      153000
+     ],
+     "mfjSpouseCovered": [
+      250000,
+      260000
+     ],
+     "mfs": [
+      0,
+      10000
+     ]
+    }
+   },
+   "childTaxCredit": 2300,
+   "childTaxCreditRefundableMax": 1800,
+   "mileageRate": 0.765,
+   "mileageRateDetail": {
+    "business": 0.765,
+    "medical": 0.225,
+    "charitable": 0.14,
+    "note": "IR-2026-155 / Notice 2027-2, Dec 28, 2026; effective Jan 1, 2027."
+   }
+  }
+ },
+ "socialSecurity": {
+  "fullRetirementAge": [
+   {
+    "birthYear": "1937 or earlier",
+    "years": 65,
+    "months": 0
+   },
+   {
+    "birthYear": "1938",
+    "years": 65,
+    "months": 2
+   },
+   {
+    "birthYear": "1939",
+    "years": 65,
+    "months": 4
+   },
+   {
+    "birthYear": "1940",
+    "years": 65,
+    "months": 6
+   },
+   {
+    "birthYear": "1941",
+    "years": 65,
+    "months": 8
+   },
+   {
+    "birthYear": "1942",
+    "years": 65,
+    "months": 10
+   },
+   {
+    "birthYear": "1943-1954",
+    "years": 66,
+    "months": 0
+   },
+   {
+    "birthYear": "1955",
+    "years": 66,
+    "months": 2
+   },
+   {
+    "birthYear": "1956",
+    "years": 66,
+    "months": 4
+   },
+   {
+    "birthYear": "1957",
+    "years": 66,
+    "months": 6
+   },
+   {
+    "birthYear": "1958",
+    "years": 66,
+    "months": 8
+   },
+   {
+    "birthYear": "1959",
+    "years": 66,
+    "months": 10
+   },
+   {
+    "birthYear": "1960 or later",
+    "years": 67,
+    "months": 0
+   }
+  ],
+  "fraNote": "SSA treats people born on January 1 as born in the prior year (POMS ranges run 1/2/YYYY through 1/1/YYYY+1).",
+  "cola2027": 3.6,
+  "cola2026": 2.8,
+  "earningsTestUnderFra": {
+   "2026": 24480,
+   "2027": 25560
+  },
+  "earningsTestYearOfFra": {
+   "2026": 65160,
+   "2027": 67920
+  }
+ },
+ "minimumWageFederal": 7.25,
+ "stateSalesTax": [
+  {
+   "state": "Alabama",
+   "abbr": "AL",
+   "stateRate": 4,
+   "avgLocalRate": 5.46,
+   "combinedRate": 9.46
+  },
+  {
+   "state": "Alaska",
+   "abbr": "AK",
+   "stateRate": 0,
+   "avgLocalRate": 1.82,
+   "combinedRate": 1.82
+  },
+  {
+   "state": "Arizona",
+   "abbr": "AZ",
+   "stateRate": 5.6,
+   "avgLocalRate": 2.94,
+   "combinedRate": 8.54
+  },
+  {
+   "state": "Arkansas",
+   "abbr": "AR",
+   "stateRate": 6.5,
+   "avgLocalRate": 2.98,
+   "combinedRate": 9.48
+  },
+  {
+   "state": "California",
+   "abbr": "CA",
+   "stateRate": 7.25,
+   "avgLocalRate": 1.78,
+   "combinedRate": 9.03
+  },
+  {
+   "state": "Colorado",
+   "abbr": "CO",
+   "stateRate": 2.9,
+   "avgLocalRate": 4.99,
+   "combinedRate": 7.89
+  },
+  {
+   "state": "Connecticut",
+   "abbr": "CT",
+   "stateRate": 6.35,
+   "avgLocalRate": 0,
+   "combinedRate": 6.35
+  },
+  {
+   "state": "Delaware",
+   "abbr": "DE",
+   "stateRate": 0,
+   "avgLocalRate": 0,
+   "combinedRate": 0
+  },
+  {
+   "state": "District of Columbia",
+   "abbr": "DC",
+   "stateRate": 6,
+   "avgLocalRate": 0,
+   "combinedRate": 6
+  },
+  {
+   "state": "Florida",
+   "abbr": "FL",
+   "stateRate": 6,
+   "avgLocalRate": 0.98,
+   "combinedRate": 6.98
+  },
+  {
+   "state": "Georgia",
+   "abbr": "GA",
+   "stateRate": 4,
+   "avgLocalRate": 3.56,
+   "combinedRate": 7.56
+  },
+  {
+   "state": "Hawaii",
+   "abbr": "HI",
+   "stateRate": 4,
+   "avgLocalRate": 0.5,
+   "combinedRate": 4.5
+  },
+  {
+   "state": "Idaho",
+   "abbr": "ID",
+   "stateRate": 6,
+   "avgLocalRate": 0.03,
+   "combinedRate": 6.03
+  },
+  {
+   "state": "Illinois",
+   "abbr": "IL",
+   "stateRate": 6.25,
+   "avgLocalRate": 2.73,
+   "combinedRate": 8.98
+  },
+  {
+   "state": "Indiana",
+   "abbr": "IN",
+   "stateRate": 7,
+   "avgLocalRate": 0,
+   "combinedRate": 7
+  },
+  {
+   "state": "Iowa",
+   "abbr": "IA",
+   "stateRate": 6,
+   "avgLocalRate": 0.94,
+   "combinedRate": 6.94
+  },
+  {
+   "state": "Kansas",
+   "abbr": "KS",
+   "stateRate": 6.5,
+   "avgLocalRate": 2.21,
+   "combinedRate": 8.71
+  },
+  {
+   "state": "Kentucky",
+   "abbr": "KY",
+   "stateRate": 6,
+   "avgLocalRate": 0,
+   "combinedRate": 6
+  },
+  {
+   "state": "Louisiana",
+   "abbr": "LA",
+   "stateRate": 5,
+   "avgLocalRate": 5.13,
+   "combinedRate": 10.13
+  },
+  {
+   "state": "Maine",
+   "abbr": "ME",
+   "stateRate": 5.5,
+   "avgLocalRate": 0,
+   "combinedRate": 5.5
+  },
+  {
+   "state": "Maryland",
+   "abbr": "MD",
+   "stateRate": 6,
+   "avgLocalRate": 0,
+   "combinedRate": 6
+  },
+  {
+   "state": "Massachusetts",
+   "abbr": "MA",
+   "stateRate": 6.25,
+   "avgLocalRate": 0,
+   "combinedRate": 6.25
+  },
+  {
+   "state": "Michigan",
+   "abbr": "MI",
+   "stateRate": 6,
+   "avgLocalRate": 0,
+   "combinedRate": 6
+  },
+  {
+   "state": "Minnesota",
+   "abbr": "MN",
+   "stateRate": 6.88,
+   "avgLocalRate": 1.26,
+   "combinedRate": 8.14
+  },
+  {
+   "state": "Mississippi",
+   "abbr": "MS",
+   "stateRate": 7,
+   "avgLocalRate": 0.06,
+   "combinedRate": 7.06
+  },
+  {
+   "state": "Missouri",
+   "abbr": "MO",
+   "stateRate": 4.23,
+   "avgLocalRate": 4.22,
+   "combinedRate": 8.44
+  },
+  {
+   "state": "Montana",
+   "abbr": "MT",
+   "stateRate": 0,
+   "avgLocalRate": 0,
+   "combinedRate": 0
+  },
+  {
+   "state": "Nebraska",
+   "abbr": "NE",
+   "stateRate": 5.5,
+   "avgLocalRate": 1.48,
+   "combinedRate": 6.98
+  },
+  {
+   "state": "Nevada",
+   "abbr": "NV",
+   "stateRate": 6.85,
+   "avgLocalRate": 1.39,
+   "combinedRate": 8.24
+  },
+  {
+   "state": "New Hampshire",
+   "abbr": "NH",
+   "stateRate": 0,
+   "avgLocalRate": 0,
+   "combinedRate": 0
+  },
+  {
+   "state": "New Jersey",
+   "abbr": "NJ",
+   "stateRate": 6.63,
+   "avgLocalRate": -0.02,
+   "combinedRate": 6.6
+  },
+  {
+   "state": "New Mexico",
+   "abbr": "NM",
+   "stateRate": 4.88,
+   "avgLocalRate": 2.8,
+   "combinedRate": 7.68
+  },
+  {
+   "state": "New York",
+   "abbr": "NY",
+   "stateRate": 4,
+   "avgLocalRate": 4.54,
+   "combinedRate": 8.54
+  },
+  {
+   "state": "North Carolina",
+   "abbr": "NC",
+   "stateRate": 4.75,
+   "avgLocalRate": 2.35,
+   "combinedRate": 7.1
+  },
+  {
+   "state": "North Dakota",
+   "abbr": "ND",
+   "stateRate": 5,
+   "avgLocalRate": 2.09,
+   "combinedRate": 7.09
+  },
+  {
+   "state": "Ohio",
+   "abbr": "OH",
+   "stateRate": 5.75,
+   "avgLocalRate": 1.54,
+   "combinedRate": 7.29
+  },
+  {
+   "state": "Oklahoma",
+   "abbr": "OK",
+   "stateRate": 4.5,
+   "avgLocalRate": 4.56,
+   "combinedRate": 9.06
+  },
+  {
+   "state": "Oregon",
+   "abbr": "OR",
+   "stateRate": 0,
+   "avgLocalRate": 0,
+   "combinedRate": 0
+  },
+  {
+   "state": "Pennsylvania",
+   "abbr": "PA",
+   "stateRate": 6,
+   "avgLocalRate": 0.34,
+   "combinedRate": 6.34
+  },
+  {
+   "state": "Rhode Island",
+   "abbr": "RI",
+   "stateRate": 7,
+   "avgLocalRate": 0,
+   "combinedRate": 7
+  },
+  {
+   "state": "South Carolina",
+   "abbr": "SC",
+   "stateRate": 6,
+   "avgLocalRate": 1.49,
+   "combinedRate": 7.49
+  },
+  {
+   "state": "South Dakota",
+   "abbr": "SD",
+   "stateRate": 4.2,
+   "avgLocalRate": 1.91,
+   "combinedRate": 6.11
+  },
+  {
+   "state": "Tennessee",
+   "abbr": "TN",
+   "stateRate": 7,
+   "avgLocalRate": 2.61,
+   "combinedRate": 9.61
+  },
+  {
+   "state": "Texas",
+   "abbr": "TX",
+   "stateRate": 6.25,
+   "avgLocalRate": 1.95,
+   "combinedRate": 8.2
+  },
+  {
+   "state": "Utah",
+   "abbr": "UT",
+   "stateRate": 6.1,
+   "avgLocalRate": 1.32,
+   "combinedRate": 7.42
+  },
+  {
+   "state": "Vermont",
+   "abbr": "VT",
+   "stateRate": 6,
+   "avgLocalRate": 0.43,
+   "combinedRate": 6.43
+  },
+  {
+   "state": "Virginia",
+   "abbr": "VA",
+   "stateRate": 5.3,
+   "avgLocalRate": 0.47,
+   "combinedRate": 5.77
+  },
+  {
+   "state": "Washington",
+   "abbr": "WA",
+   "stateRate": 6.5,
+   "avgLocalRate": 3.07,
+   "combinedRate": 9.57
+  },
+  {
+   "state": "West Virginia",
+   "abbr": "WV",
+   "stateRate": 6,
+   "avgLocalRate": 0.6,
+   "combinedRate": 6.6
+  },
+  {
+   "state": "Wisconsin",
+   "abbr": "WI",
+   "stateRate": 5,
+   "avgLocalRate": 0.72,
+   "combinedRate": 5.72
+  },
+  {
+   "state": "Wyoming",
+   "abbr": "WY",
+   "stateRate": 4,
+   "avgLocalRate": 1.39,
+   "combinedRate": 5.39
+  }
+ ],
+ "stateSalesTaxMeta": {
+  "report": "Tax Foundation, State and Local Sales Tax Rates, Midyear 2026",
+  "published": "2026-07-06",
+  "ratesAsOf": "2026-07-01",
+  "units": "percent",
+  "populationWeightedUsAverageCombined": 7.53,
+  "notes": [
+   "Values are as displayed in the report table (rounded to 2 decimals). Statutory state rates that are rounded there: MO 4.225, NM 4.875, MN 6.875, NJ 6.625.",
+   "Louisiana combined is 10.13 in the table but 10.11 in the report text.",
+   "New Jersey avg local is -0.02 (Urban Enterprise Zones collect at half rate), combined 6.60.",
+   "California 7.25 includes a mandatory 1.25 statewide local add-on; Utah 6.10 and Virginia 5.30 likewise include mandatory statewide local taxes (Tax Foundation convention).",
+   "Average local rate is population-weighted; not the rate in any particular city."
+  ]
+ },
+ "stateIncomeTax": [
+  {
+   "state": "Alabama",
+   "abbr": "AL",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2,
+   "topRate": 5
+  },
+  {
+   "state": "Alaska",
+   "abbr": "AK",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "Arizona",
+   "abbr": "AZ",
+   "type": "flat",
+   "rate": 2.5,
+   "lowRate": 2.5,
+   "topRate": 2.5
+  },
+  {
+   "state": "Arkansas",
+   "abbr": "AR",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2,
+   "topRate": 3.9
+  },
+  {
+   "state": "California",
+   "abbr": "CA",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 1,
+   "topRate": 13.3
+  },
+  {
+   "state": "Colorado",
+   "abbr": "CO",
+   "type": "flat",
+   "rate": 4.4,
+   "lowRate": 4.4,
+   "topRate": 4.4
+  },
+  {
+   "state": "Connecticut",
+   "abbr": "CT",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2,
+   "topRate": 6.99
+  },
+  {
+   "state": "Delaware",
+   "abbr": "DE",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2.2,
+   "topRate": 6.6
+  },
+  {
+   "state": "District of Columbia",
+   "abbr": "DC",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 4,
+   "topRate": 10.75
+  },
+  {
+   "state": "Florida",
+   "abbr": "FL",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "Georgia",
+   "abbr": "GA",
+   "type": "flat",
+   "rate": 5.19,
+   "lowRate": 5.19,
+   "topRate": 5.19
+  },
+  {
+   "state": "Hawaii",
+   "abbr": "HI",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 1.4,
+   "topRate": 11
+  },
+  {
+   "state": "Idaho",
+   "abbr": "ID",
+   "type": "flat",
+   "rate": 5.3,
+   "lowRate": 5.3,
+   "topRate": 5.3
+  },
+  {
+   "state": "Illinois",
+   "abbr": "IL",
+   "type": "flat",
+   "rate": 4.95,
+   "lowRate": 4.95,
+   "topRate": 4.95
+  },
+  {
+   "state": "Indiana",
+   "abbr": "IN",
+   "type": "flat",
+   "rate": 2.95,
+   "lowRate": 2.95,
+   "topRate": 2.95
+  },
+  {
+   "state": "Iowa",
+   "abbr": "IA",
+   "type": "flat",
+   "rate": 3.8,
+   "lowRate": 3.8,
+   "topRate": 3.8
+  },
+  {
+   "state": "Kansas",
+   "abbr": "KS",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 5.2,
+   "topRate": 5.58
+  },
+  {
+   "state": "Kentucky",
+   "abbr": "KY",
+   "type": "flat",
+   "rate": 3.5,
+   "lowRate": 3.5,
+   "topRate": 3.5
+  },
+  {
+   "state": "Louisiana",
+   "abbr": "LA",
+   "type": "flat",
+   "rate": 3,
+   "lowRate": 3,
+   "topRate": 3
+  },
+  {
+   "state": "Maine",
+   "abbr": "ME",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 5.8,
+   "topRate": 7.15
+  },
+  {
+   "state": "Maryland",
+   "abbr": "MD",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2,
+   "topRate": 6.5
+  },
+  {
+   "state": "Massachusetts",
+   "abbr": "MA",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 5,
+   "topRate": 9
+  },
+  {
+   "state": "Michigan",
+   "abbr": "MI",
+   "type": "flat",
+   "rate": 4.25,
+   "lowRate": 4.25,
+   "topRate": 4.25
+  },
+  {
+   "state": "Minnesota",
+   "abbr": "MN",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 5.35,
+   "topRate": 9.85
+  },
+  {
+   "state": "Mississippi",
+   "abbr": "MS",
+   "type": "flat",
+   "rate": 4,
+   "lowRate": 4,
+   "topRate": 4
+  },
+  {
+   "state": "Missouri",
+   "abbr": "MO",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2,
+   "topRate": 4.7
+  },
+  {
+   "state": "Montana",
+   "abbr": "MT",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 4.7,
+   "topRate": 5.65
+  },
+  {
+   "state": "Nebraska",
+   "abbr": "NE",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2.46,
+   "topRate": 4.55
+  },
+  {
+   "state": "Nevada",
+   "abbr": "NV",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "New Hampshire",
+   "abbr": "NH",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "New Jersey",
+   "abbr": "NJ",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 1.4,
+   "topRate": 10.75
+  },
+  {
+   "state": "New Mexico",
+   "abbr": "NM",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 1.5,
+   "topRate": 5.9
+  },
+  {
+   "state": "New York",
+   "abbr": "NY",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 3.9,
+   "topRate": 10.9
+  },
+  {
+   "state": "North Carolina",
+   "abbr": "NC",
+   "type": "flat",
+   "rate": 3.99,
+   "lowRate": 3.99,
+   "topRate": 3.99
+  },
+  {
+   "state": "North Dakota",
+   "abbr": "ND",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 1.95,
+   "topRate": 2.5
+  },
+  {
+   "state": "Ohio",
+   "abbr": "OH",
+   "type": "flat",
+   "rate": 2.75,
+   "lowRate": 2.75,
+   "topRate": 2.75
+  },
+  {
+   "state": "Oklahoma",
+   "abbr": "OK",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2.5,
+   "topRate": 4.5
+  },
+  {
+   "state": "Oregon",
+   "abbr": "OR",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 4.75,
+   "topRate": 9.9
+  },
+  {
+   "state": "Pennsylvania",
+   "abbr": "PA",
+   "type": "flat",
+   "rate": 3.07,
+   "lowRate": 3.07,
+   "topRate": 3.07
+  },
+  {
+   "state": "Rhode Island",
+   "abbr": "RI",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 3.75,
+   "topRate": 5.99
+  },
+  {
+   "state": "South Carolina",
+   "abbr": "SC",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 0,
+   "topRate": 6
+  },
+  {
+   "state": "South Dakota",
+   "abbr": "SD",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "Tennessee",
+   "abbr": "TN",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "Texas",
+   "abbr": "TX",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  },
+  {
+   "state": "Utah",
+   "abbr": "UT",
+   "type": "flat",
+   "rate": 4.5,
+   "lowRate": 4.5,
+   "topRate": 4.5
+  },
+  {
+   "state": "Vermont",
+   "abbr": "VT",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 3.35,
+   "topRate": 8.75
+  },
+  {
+   "state": "Virginia",
+   "abbr": "VA",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2,
+   "topRate": 5.75
+  },
+  {
+   "state": "Washington",
+   "abbr": "WA",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null,
+   "note": "No tax on wages; 7%/9% tax on long-term capital gains only."
+  },
+  {
+   "state": "West Virginia",
+   "abbr": "WV",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 2.22,
+   "topRate": 4.82
+  },
+  {
+   "state": "Wisconsin",
+   "abbr": "WI",
+   "type": "graduated",
+   "rate": null,
+   "lowRate": 3.5,
+   "topRate": 7.65
+  },
+  {
+   "state": "Wyoming",
+   "abbr": "WY",
+   "type": "none",
+   "rate": null,
+   "lowRate": null,
+   "topRate": null
+  }
+ ],
+ "stateIncomeTaxMeta": {
+  "report": "Tax Foundation, State Individual Income Tax Rates and Brackets, 2026",
+  "published": "2026-02-17",
+  "ratesAsOf": "2026-01-01",
+  "units": "percent",
+  "basis": "single filer, wage/ordinary income; state-level only (local income taxes excluded)",
+  "notes": [
+   "Washington taxes only long-term capital gains (7% and 9%); no tax on wages, so typed 'none' with a note.",
+   "South Carolina: lowest bracket is 0%; top rate 6.0% was temporary through June 30, 2026 and scheduled to revert to 6.2% - verify current SC rate.",
+   "Massachusetts 9% top rate = 5% flat plus 4% surtax on income over ~$1M.",
+   "Rates reflect Jan 1, 2026; any mid-2026 legislative changes are not captured."
+  ]
+ },
+ "rates": {
+  "mortgage30": {
+   "value": 7.21,
+   "asOf": "2026-12-24",
+   "source": "Freddie Mac PMMS"
+  },
+  "mortgage15": {
+   "value": 6.59,
+   "asOf": "2026-12-24",
+   "source": "Freddie Mac PMMS"
+  },
+  "autoNew": {
+   "value": 6.36,
+   "asOf": "Q3 2026",
+   "source": "Experian State of the Automotive Finance Market Q3 2026",
+   "alt": {
+    "value": 7.54,
+    "asOf": "Q3 2026",
+    "source": "Federal Reserve G.19, 60-month new car loan at commercial banks"
+   }
+  },
+  "autoUsed": {
+   "value": 11.16,
+   "asOf": "Q3 2026",
+   "source": "Experian State of the Automotive Finance Market Q3 2026"
+  },
+  "creditCardApr": {
+   "value": 21.19,
+   "asOf": "Q3 2026",
+   "source": "Federal Reserve G.19, all accounts (released 2026-12-07)",
+   "alt": [
+    {
+     "value": 22.36,
+     "asOf": "Q3 2026",
+     "source": "Federal Reserve G.19, accounts assessed interest"
+    },
+    {
+     "value": 19.77,
+     "asOf": "2026-12-02",
+     "source": "Bankrate national average"
+    }
+   ]
+  },
+  "savingsApy": {
+   "value": 4.3,
+   "asOf": "2026-12-30",
+   "source": "Bankrate top high-yield savings list: range 3.95%-4.60%, typical ~4.2-4.4%",
+   "topApy": 4.6,
+   "nationalAverageApy": 0.58
+  },
+  "cpiInflation": {
+   "value": 3.7,
+   "asOf": "2026-11",
+   "source": "BLS CPI-U all items, 12 months ending November 2026, NSA (released 2026-12-10)",
+   "coreCpi": 2.9
+  }
+ },
+ "sources": [
+  {
+   "topic": "2026 federal brackets, standard deduction, LTCG, CTC",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+   "note": "Rev. Proc. 2025-32; PDF text extracted and read directly."
+  },
+  {
+   "topic": "2027 federal brackets, standard deduction, LTCG, CTC",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+   "note": "Rev. Proc. 2026-35; PDF read directly. News release: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+  },
+  {
+   "topic": "Senior deduction ($6,000, 2025-2028)",
+   "url": "https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors",
+   "note": "Amount, years and MAGI thresholds confirmed; phase-out rate not stated on page."
+  },
+  {
+   "topic": "FICA rates and 2027 wage base",
+   "url": "https://www.irs.gov/taxtopics/tc751",
+   "note": "6.2% / 1.45% / 0.9%; $192,300 for 2027."
+  },
+  {
+   "topic": "2026 wage base and SE tax rate",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+   "note": "15.3% = 12.4% + 2.9%; $184,500 for 2026."
+  },
+  {
+   "topic": "Additional Medicare Tax thresholds",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/questions-and-answers-for-the-additional-medicare-tax",
+   "note": ""
+  },
+  {
+   "topic": "2027 COLA, wage base, earnings test",
+   "url": "https://www.journalofaccountancy.com/news/2026/oct/social-security-wage-base-and-cola-announced-for-2027/",
+   "note": "ssa.gov fact sheet (https://www.ssa.gov/news/en/cola/factsheets/2027.html) returned HTTP 403 to automated fetch; figures taken from Journal of Accountancy and IRS Topic 751, which agree."
+  },
+  {
+   "topic": "2027 retirement plan limits",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+   "note": "Notice 2026-66."
+  },
+  {
+   "topic": "2026 retirement plan limits",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+   "note": ""
+  },
+  {
+   "topic": "HSA limits 2026",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-19.pdf",
+   "note": "Rev. Proc. 2025-19"
+  },
+  {
+   "topic": "HSA limits 2027",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+   "note": "Rev. Proc. 2026-24"
+  },
+  {
+   "topic": "Mileage rates 2026/2027",
+   "url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-765-cents-per-mile-for-2027",
+   "note": "IR-2026-155; also documents the 2026 midyear increase to 76 cents."
+  },
+  {
+   "topic": "Federal minimum wage",
+   "url": "https://www.dol.gov/agencies/whd/minimum-wage",
+   "note": "$7.25 since July 24, 2009."
+  },
+  {
+   "topic": "Full retirement age",
+   "url": "https://secure.ssa.gov/poms.nsf/lnx/0300615003",
+   "note": "SSA POMS RS 00615.003"
+  },
+  {
+   "topic": "State sales tax",
+   "url": "https://taxfoundation.org/data/all/state/2026-sales-tax-rates-midyear/",
+   "note": "Midyear 2026, rates as of July 1, 2026."
+  },
+  {
+   "topic": "State income tax",
+   "url": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+   "note": "As of Jan 1, 2026."
+  },
+  {
+   "topic": "Mortgage rates",
+   "url": "https://www.freddiemac.com/pmms",
+   "note": "Week of Dec 24, 2026."
+  },
+  {
+   "topic": "Auto loan APR",
+   "url": "https://www.experianplc.com/newsroom/press-releases/2026/car-segment-gains-ground-in-new-vehicle-financing-in-q3-2026--ac",
+   "note": "Figures seen via search-result summary of the Experian Q3 2026 release, not a direct page read."
+  },
+  {
+   "topic": "Credit card APR, bank auto loan rates",
+   "url": "https://www.federalreserve.gov/releases/g19/current/",
+   "note": "G.19 released Dec 7, 2026."
+  },
+  {
+   "topic": "Credit card APR (alt)",
+   "url": "https://www.bankrate.com/credit-cards/advice/current-interest-rates/",
+   "note": ""
+  },
+  {
+   "topic": "Savings APY",
+   "url": "https://www.bankrate.com/banking/savings/rates/",
+   "note": "Market survey, not an official statistic."
+  },
+  {
+   "topic": "CPI",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "note": ""
+  }
+ ],
+ "unverified": [
+  "federal.*.standardDeduction.seniorDeductionDetail.phaseOutRate: IRS pages fetched do not state the phase-out rate (set null).",
+  "federal.2026.limits.hsaCatchUp55: not confirmed from a fetched primary source for 2026 (set null); 2027 value of 1000 reported as unchanged by secondary coverage of Rev. Proc. 2026-24.",
+  "rates.autoNew / rates.autoUsed (Experian 6.36% / 11.16%): from search summaries of the Experian release, not read directly on the page.",
+  "rates.savingsApy.value (4.3): a judgment midpoint of Bankrate's top-offer list (3.95%-4.60%), not a published statistic.",
+  "socialSecurity COLA/earnings-test figures: ssa.gov blocked automated access (403); confirmed via Journal of Accountancy and IRS instead.",
+  "stateIncomeTax: reflects Jan 1, 2026 only; South Carolina top rate may now be 6.2% (scheduled reversion July 1, 2026)."
+ ]
+}
