@@ -79,19 +79,4 @@ export const STATE_INCOME = stateIncomeTax as StateIncome[];
 export interface StateSales { state: string; abbr: string; stateRate: number; avgLocalRate: number; combinedRate: number }
 export const STATE_SALES = stateSalesTax as StateSales[];
 
-/**
- * Rough effective state income tax rate (percent of taxable wages).
- * Exact for no-tax states, close for flat-tax states, and only an approximation for graduated states,
- * where it climbs from the lowest rate toward the top rate as income rises.
- */
-export function estimateStateRate(abbr: string, wages: number): { rate: number; exact: boolean; info: StateIncome | undefined } {
-  const info = STATE_INCOME.find((s) => s.abbr === abbr);
-  if (!info || info.type === 'none') return { rate: 0, exact: true, info };
-  if (info.type === 'flat') return { rate: info.rate ?? info.topRate ?? 0, exact: false, info };
-  const low = info.lowRate ?? 0;
-  const top = info.topRate ?? low;
-  const climb = Math.sqrt(Math.min(1, Math.max(0, wages) / 400000)) * 0.5;
-  return { rate: low + (top - low) * climb, exact: false, info };
-}
-
 export const slugifyState = (name: string) => name.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');

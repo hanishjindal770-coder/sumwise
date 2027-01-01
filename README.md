@@ -46,6 +46,10 @@ Settings > Pages, run the workflow again from the Actions tab.
 - `src/pages/convert/[pair].astro`: a page for each popular unit conversion (list in `src/lib/units.ts`).
 - `src/pages/scientific-calculator.astro`: the keypad calculator.
 - `src/pages/embed/[slug].astro`: bare versions for the Embed button (not indexed).
+- `src/pages/paycheck-calculator/[state].astro`: a paycheck page for each state.
+- `src/data/state-income-tax.json`: each state's brackets, deduction and exemptions (full version with notes and
+  sources in `docs/research/state-income-tax-full.json`). State-specific rules live in `src/lib/state-tax.ts`.
+  **Update each January**; several states change rates every year.
 - `src/data/us-data.json`: tax brackets, limits and rates with their sources. **Update each autumn** when the
   IRS publishes next year's figures, then update the tables quoted in the tax pages' text.
 

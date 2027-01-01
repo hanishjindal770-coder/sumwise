@@ -1,0 +1,163 @@
+---
+// One page per state: /paycheck-calculator/california/
+import Layout from '../../layouts/Layout.astro';
+import Calculator from '../../components/Calculator.astro';
+import Ad from '../../components/Ad.astro';
+import { BY_SLUG } from '../../lib/registry';
+import { slugifyState } from '../../lib/tax';
+import { STATE_CAVEATS, STATE_RULES, STATE_TAX_YEAR, type StateRule } from '../../lib/state-tax';
+import { defaultValues } from '../../lib/engine';
+import { breadcrumbs, faqPage, webApp } from '../../lib/schema';
+import { pct, usd, usd0 } from '../../lib/format';
+import type { ResultOk } from '../../lib/types';
+
+export function getStaticPaths() {
+  return STATE_RULES.map((s) => ({ params: { state: slugifyState(s.state) }, props: { s } }));
+}
+interface Props { s: StateRule }
+const { s } = Astro.props;
+const entry = BY_SLUG['paycheck-calculator'];
+const name = s.state;
+const the = s.abbr === 'DC' ? 'the ' : '';
+const path = `/paycheck-calculator/${slugifyState(name)}/`;
+const none = s.type === 'none';
+const flat = s.type === 'flat';
+const top = s.brackets.single.length ? s.brackets.single[s.brackets.single.length - 1].rate * 100 : 0;
+const low = s.brackets.single.find((b) => b.rate > 0)?.rate ?? 0;
+const base = defaultValues(entry.calc.fields);
+const run = (salary: number, status = 'single') => entry.calc.compute({ ...base, state: s.abbr, salary, status, k401: 0 }) as ResultOk;
+const item = (r: ResultOk, label: string) => r.items?.find((i) => i.label.startsWith(label))?.value ?? '';
+const salaries = [40000, 50000, 60000, 75000, 100000, 125000, 150000, 200000];
+const rows = salaries.map((salary) => {
+  const r = run(salary);
+  const annual = (r.primary.n ?? 0) * 26;
+  return { salary, per: r.primary.value, annual, state: item(r, name), keep: (annual / salary) * 100 };
+});
+const ex = rows.find((r) => r.salary === 75000)!;
+const tx = run(75000);
+const title = `${name} Paycheck Calculator: Take-Home Pay (2027)`;
+const description = none
+  ? `Free ${name} paycheck calculator. ${name} has no state income tax on wages, so see your take-home pay after federal income tax, Social Security and Medicare.`
+  : `Free ${name} paycheck calculator. See take-home pay after federal tax, Social Security, Medicare and ${name}’s ${flat ? `${pct(top, 3)} flat` : `${pct(low * 100, 3)} to ${pct(top, 3)}`} state income tax.`;
+const fmtRange = (b: { from: number }[], i: number) => (b[i + 1] ? `${usd0(b[i].from)} to ${usd0(b[i + 1].from)}` : `Over ${usd0(b[i].from)}`);
+const pe = s.personalExemption;
+const caveat = STATE_CAVEATS[s.abbr];
+const faqs = [
+  {
+    q: `How much is $75,000 a year after taxes in ${the}${name}?`,
+    a: `A single filer earning $75,000 in ${the}${name} takes home about ${usd0(ex.annual)} a year, or ${ex.per} every two weeks, after federal income tax, Social Security, Medicare${none ? '' : ` and ${ex.state.replace('−', '')} per paycheck of state income tax`}. That assumes the standard deduction and no pre-tax deductions.`,
+  },
+  {
+    q: `What is the income tax rate in ${the}${name}?`,
+    a: none
+      ? `${name} does not tax wages, so only federal income tax, Social Security and Medicare come out of a paycheck.`
+      : flat
+        ? `${name} has a flat state income tax of ${pct(top, 3)} for ${STATE_TAX_YEAR}.`
+        : `${name} has graduated state income tax rates from ${pct(low * 100, 3)} to ${pct(top, 3)} for ${STATE_TAX_YEAR}. The rate on each bracket applies only to the income inside it.`,
+  },
+  {
+    q: `What taxes come out of a paycheck in ${the}${name}?`,
+    a: `Federal income tax, Social Security (6.2%) and Medicare (1.45%) come out of every paycheck in every state.${none ? ` ${name} adds no state income tax on wages.` : ` ${name} also withholds state income tax.`}${caveat ? ` ${caveat}` : ''}`,
+  },
+];
+const ALL = STATE_RULES;
+---
+
+<Layout
+  title={title.length <= 62 ? title : `${name} Paycheck Calculator (2027)`}
+  description={description.length <= 165 ? description : description.slice(0, description.lastIndexOf(' ', 160)) + '.'}
+  path={path}
+  activeCategory="tax-pay"
+  schema={[
+    webApp({ name: `${name} Paycheck Calculator`, description, path, category: 'tax-pay', updated: '2027-01-01' }),
+    breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Tax & Paycheck Calculators', path: '/tax-pay/' }, { name: 'Paycheck Calculator', path: '/paycheck-calculator/' }, { name, path }]),
+    faqPage(faqs),
+  ]}
+>
+  <nav aria-label="Breadcrumb">
+    <ol class="crumbs">
+      <li><a href="/">Home</a></li>
+      <li><a href="/tax-pay/">Tax & Paycheck Calculators</a></li>
+      <li><a href="/paycheck-calculator/">Paycheck Calculator</a></li>
+      <li aria-current="page">{name}</li>
+    </ol>
+  </nav>
+  <header class="page-head">
+    <h1>{name} Paycheck Calculator</h1>
+    <p class="lede">
+      {none
+        ? `Estimate your take-home pay in ${the}${name}. ${name} has no state income tax on wages, so your paycheck is reduced only by federal income tax, Social Security and Medicare.`
+        : `Estimate your take-home pay in ${the}${name} after federal income tax, Social Security, Medicare and ${name} state income tax, worked out from the state’s own ${flat ? 'rate' : 'brackets'}, deduction and exemptions.`}
+    </p>
+  </header>
+
+  <Calculator entry={entry} initial={{ state: s.abbr }} />
+  <Ad slot="calc-below" />
+
+  <div class="content">
+    <article class="prose">
+      <section>
+        <h2>Take-home pay in {the}{name} by salary</h2>
+        <table>
+          <thead><tr><th>Salary</th><th>Take-home per year</th><th>Every two weeks</th>{!none && <th>State tax per paycheck</th>}<th>You keep</th></tr></thead>
+          <tbody>
+            {rows.map((r) => <tr><td>{usd0(r.salary)}</td><td>{usd0(r.annual)}</td><td>{r.per}</td>{!none && <td>{r.state.replace('−', '')}</td>}<td>{pct(r.keep, 1)}</td></tr>)}
+          </tbody>
+        </table>
+        <p>Single filer, paid every two weeks, 2027 federal brackets and standard deduction, no 401(k) or other pre-tax deductions. Change any of these in the calculator above.</p>
+      </section>
+
+      {!none && (
+        <section>
+          <h2>{name} income tax {flat ? 'rate' : 'brackets'} ({STATE_TAX_YEAR})</h2>
+          {flat ? (
+            <p>{name} taxes income at a flat <strong>{pct(top, 3)}</strong>.</p>
+          ) : (
+            <table>
+              <thead><tr><th>Rate</th><th>Single: taxable income</th><th>Married filing jointly</th></tr></thead>
+              <tbody>
+                {s.brackets.single.map((b, i) => <tr><td>{pct(b.rate * 100, 3)}</td><td>{fmtRange(s.brackets.single, i)}</td><td>{s.brackets.married[i] ? fmtRange(s.brackets.married, i) : ''}</td></tr>)}
+              </tbody>
+            </table>
+          )}
+          <table>
+            <tbody>
+              <tr><th>Standard deduction</th><td>{(s.standardDeduction.single ?? 0) > 0 ? `${usd0(s.standardDeduction.single!)} single, ${usd0(s.standardDeduction.married ?? 0)} married filing jointly` : 'None'}</td></tr>
+              <tr><th>Personal exemption</th><td>{pe.kind === 'none' || ((pe.single ?? 0) === 0 && (pe.dependent ?? 0) === 0) ? 'None' : `${usd0(pe.single ?? 0)} single, ${usd0(pe.married ?? 0)} married, ${usd0(pe.dependent ?? 0)} per dependent (${pe.kind === 'credit' ? 'a credit against tax' : 'a deduction from income'})`}</td></tr>
+            </tbody>
+          </table>
+          {caveat && <p><strong>Not included:</strong> {caveat}</p>}
+          <p>State figures are for tax year {STATE_TAX_YEAR}, taken from the {name} revenue department where available and the Tax Foundation’s annual table otherwise. Withholding on your actual pay stub follows your state W-4 and can differ from the tax you finally owe.</p>
+        </section>
+      )}
+
+      <section>
+        <h2>Worked example: $75,000 in {the}{name}</h2>
+        <ul>
+          {(tx.steps ?? []).map((line) => <li>{line}</li>)}
+        </ul>
+      </section>
+
+      <section>
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          {faqs.map((f) => (
+            <details>
+              <summary>{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <p class="reviewed">Last reviewed <time datetime="2027-01-01">January 1, 2027</time>. See the main <a href="/paycheck-calculator/">paycheck calculator</a> for how each deduction works, or the <a href={`/sales-tax-calculator/${slugifyState(name)}/`}>{name} sales tax calculator</a>.</p>
+    </article>
+    <aside class="aside" style="position:static">
+      <div>
+        <h2>Paycheck calculator by state</h2>
+        <ul class="linklist">
+          {ALL.map((x) => <li><a href={`/paycheck-calculator/${slugifyState(x.state)}/`} aria-current={x.abbr === s.abbr ? 'page' : undefined}>{x.state}</a></li>)}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</Layout>

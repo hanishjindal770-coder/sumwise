@@ -1,0 +1,3348 @@
+{
+  "taxYear": 2026,
+  "generatedOn": "2027-01-01",
+  "sources": [
+    {
+      "topic": "Primary: all 50 states + DC",
+      "url": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+      "note": "Tax Foundation, 'State Individual Income Tax Rates and Brackets, 2026' (rates as of Jan 1, 2026; HTML table plus Excel https://taxfoundation.org/wp-content/uploads/2026/02/2026-State-Individual-Income-Tax-Rates-Brackets.xlsx, incl. footnotes). Published Feb 2026, so it predates several 2026 laws made retroactive to Jan 1, 2026 (AR, GA, ME, SC, UT, WV) and uses 2025 inflation-indexed amounts for some states (CA, ID, MA, ND, OR, VT)."
+    },
+    {
+      "topic": "Tax Foundation 2027 edition check",
+      "url": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2027/",
+      "note": "As of 2027-01-01 no 2027 edition exists (URL returns 404; the generic /state-income-tax-rates/ URL still serves the 2025 edition, and no 'State Tax Changes Taking Effect January 1, 2027' article was found via the site's search API)."
+    },
+    {
+      "topic": "Mid-2026 and scheduled changes overview",
+      "url": "https://taxfoundation.org/research/all/state/2027-state-tax-competitiveness-index/",
+      "note": "Tax Foundation 2027 State Tax Competitiveness Index (snapshot July 1, 2026): notes AR 3.7%, GA 4.99%, ME 2% surcharge, SC 5.21%, UT 4.45%, HI 13% bracket from 2027, RI surtax from 2027, NC 3.49% in 2027, WA 9.9% tax from 2028."
+    },
+    {
+      "topic": "Federal standard deduction",
+      "url": "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/",
+      "note": "2026 federal amounts $16,100 / $32,200 (given by requester; Missouri DOR's 2026 page shows the same conformity amounts). 2027 federal amounts $16,600 / $33,200 inferred from Maine Revenue Services' 2027 schedule, which states Maine's standard deduction equals the federal amount."
+    },
+    {
+      "topic": "AL 2026 state source",
+      "url": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/",
+      "note": "See state notes."
+    },
+    {
+      "topic": "AZ 2026 state source",
+      "url": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140_i.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "AR 2026 state source",
+      "url": "https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "CA 2026 state source",
+      "url": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "CO 2026 state source",
+      "url": "https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "CT 2026 state source",
+      "url": "https://portal.ct.gov/-/media/drs/forms/2026/income/2026-ct-1040-instructions_1226.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "DE 2026 state source",
+      "url": "https://revenue.delaware.gov/personal-income-tax-faqs/",
+      "note": "See state notes."
+    },
+    {
+      "topic": "DC 2026 state source",
+      "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+      "note": "See state notes."
+    },
+    {
+      "topic": "GA 2026 state source",
+      "url": "https://dor.georgia.gov/taxes/important-tax-updates",
+      "note": "See state notes."
+    },
+    {
+      "topic": "HI 2026 state source",
+      "url": "https://files.hawaii.gov/tax/forms/2026/n11ins.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "ID 2026 state source",
+      "url": "https://tax.idaho.gov/wp-content/uploads/pubs/EPB00744/EPB00744_07-23-2026.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "IL 2026 state source",
+      "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/bulletins/documents/2026/fy-2026-15.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "IN 2026 state source",
+      "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+      "note": "See state notes."
+    },
+    {
+      "topic": "IA 2026 state source",
+      "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+      "note": "See state notes."
+    },
+    {
+      "topic": "KS 2026 state source",
+      "url": "https://www.ksrevenue.gov/pdf/ip26.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "KY 2026 state source",
+      "url": "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx",
+      "note": "See state notes."
+    },
+    {
+      "topic": "LA 2026 state source",
+      "url": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/what-are-the-individual-income-tax-rates-and-brackets/",
+      "note": "See state notes."
+    },
+    {
+      "topic": "ME 2026 state source",
+      "url": "https://www1.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MD 2026 state source",
+      "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2026/resident-booklet.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MA 2026 state source",
+      "url": "https://www.mass.gov/info-details/tax-rates",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MI 2026 state source",
+      "url": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MN 2026 state source",
+      "url": "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MS 2026 state source",
+      "url": "https://www.dor.ms.gov/individual/tax-rates",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MO 2026 state source",
+      "url": "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/",
+      "note": "See state notes."
+    },
+    {
+      "topic": "MT 2026 state source",
+      "url": "https://revenue.mt.gov/news/recent-news/HB-337",
+      "note": "See state notes."
+    },
+    {
+      "topic": "NE 2026 state source",
+      "url": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/2026_tax_tables.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "NJ 2026 state source",
+      "url": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "NY 2026 state source",
+      "url": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm",
+      "note": "See state notes."
+    },
+    {
+      "topic": "NC 2026 state source",
+      "url": "https://www.ncdor.gov/taxes-forms/tax-rate-schedules",
+      "note": "See state notes."
+    },
+    {
+      "topic": "ND 2026 state source",
+      "url": "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2025-iit/28709-form-nd-1es-2026.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "OH 2026 state source",
+      "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/DRAFTS/2026/it1040-booklet-draft.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "OK 2026 state source",
+      "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-Pkt.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "OR 2026 state source",
+      "url": "https://www.oregon.gov/dor/forms/FormsPubs/form-or-40-inst_101-040-1_2026.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "PA 2026 state source",
+      "url": "https://www.pa.gov/agencies/revenue/resources/tax-rates",
+      "note": "See state notes."
+    },
+    {
+      "topic": "RI 2026 state source",
+      "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-11/ADV_2026_24_Inflation_Adjustments.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "SC 2026 state source",
+      "url": "https://dor.sc.gov/sites/dor/files/policies/IL26-23.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "UT 2026 state source",
+      "url": "https://files.tax.utah.gov/tax/forms/drafts/tc-40.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "VT 2026 state source",
+      "url": "https://tax.vermont.gov/sites/tax/files/documents/IN-114-Instr-2026.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "VA 2026 state source",
+      "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2026-760-instructions.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "WV 2026 state source",
+      "url": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx",
+      "note": "See state notes."
+    },
+    {
+      "topic": "WI 2026 state source",
+      "url": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf",
+      "note": "See state notes."
+    },
+    {
+      "topic": "CA 2026 indexed standard deduction and exemption credits",
+      "url": "https://www.ftb.ca.gov/about-ftb/newsroom/tax-news/2026/10.html",
+      "note": "FTB Tax News October 2026."
+    },
+    {
+      "topic": "GA 2026 standard deduction / dependent exemption",
+      "url": "https://dor.georgia.gov/individual-part-year-residents-time-ratio-and-georgia-itemized-deductions",
+      "note": "2026 Schedule 3 line references: $15,000/$30,000 standard deduction; $5,000 per dependent."
+    },
+    {
+      "topic": "AR 2026 rate tables",
+      "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2027%2FSummary+Budget+Manuals%2F2026+Tax+Handbook.pdf",
+      "note": "2026 Arkansas Legislative Tax Handbook."
+    },
+    {
+      "topic": "MD 2026 rate schedules / exemption phase-out",
+      "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2026-pv-worksheet.pdf",
+      "note": "2026 PV worksheet (rate schedules match the resident booklet; its standard deduction figures are the 2025 amounts)."
+    },
+    {
+      "topic": "MN 2026 standard deduction",
+      "url": "https://www.revenue.state.mn.us/minnesota-standard-deduction",
+      "note": "2026 amounts."
+    },
+    {
+      "topic": "MN 2026 dependent exemption",
+      "url": "https://www.revenue.state.mn.us/sites/default/files/2025-12/inflation-adjusted-amounts-2026.pdf",
+      "note": "$5,300."
+    },
+    {
+      "topic": "NC standard deduction",
+      "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/north-carolina-standard-deduction-or-north-carolina-itemized-deductions",
+      "note": ""
+    },
+    {
+      "topic": "NC 2027 withholding publication",
+      "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
+      "note": "2027 NC-30: individual rate 3.49%, withholding 3.59%."
+    },
+    {
+      "topic": "NY 2026 changes",
+      "url": "https://www.tax.ny.gov/guidance/new/2026/income.htm",
+      "note": "Rate reductions phased in over 2026-2027."
+    },
+    {
+      "topic": "OR 2026 rate charts",
+      "url": "https://www.oregon.gov/dor/forms/FormsPubs/publication-or-estimate_101-026_2026.pdf",
+      "note": "Charts S and J."
+    },
+    {
+      "topic": "SC 2026 overview",
+      "url": "https://dor.sc.gov/tax/individual-income",
+      "note": "SCIAD amounts, 1.99%/5.21% rates, $5,040 dependent exemption."
+    },
+    {
+      "topic": "VA 2026/2027 standard deduction",
+      "url": "https://www.tax.virginia.gov/news/new-virginia-tax-laws",
+      "note": ""
+    },
+    {
+      "topic": "VT 2026 withholding tables",
+      "url": "https://tax.vermont.gov/sites/tax/files/documents/TaxTables-2026.pdf",
+      "note": "Consistent with IN-114 brackets."
+    },
+    {
+      "topic": "VT 2026 standard deduction / exemption",
+      "url": "https://tax.vermont.gov/sites/tax/files/documents/2026%20Fall%20Symposium%20-%20All%20Slides%20w%20alt%20text.pdf",
+      "note": ""
+    },
+    {
+      "topic": "WI 2026 rates",
+      "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+      "note": ""
+    },
+    {
+      "topic": "MI 2026 rate notice",
+      "url": "https://www.michigan.gov/treasury/reference/taxpayer-notices/2026/04/15/425-income-tax-rate-for-individuals-and-fiduciaries-in-2026-tax-year",
+      "note": ""
+    },
+    {
+      "topic": "IL 2026 estimated tax form",
+      "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/incometax/documents/currentyear/individual/il-1040-es.pdf",
+      "note": ""
+    },
+    {
+      "topic": "HI July 2026 tax system outline",
+      "url": "https://files.hawaii.gov/tax/news/pubs/26outline.pdf",
+      "note": "Rates 1.4%-13% for tax years after Dec 31, 2026."
+    },
+    {
+      "topic": "MN 2027 brackets",
+      "url": "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets",
+      "note": ""
+    },
+    {
+      "topic": "KY 2027 standard deduction",
+      "url": "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2027-Standard-Deduction.aspx",
+      "note": ""
+    },
+    {
+      "topic": "MO 2027 withholding formula",
+      "url": "https://dor.mo.gov/forms/Withholding%20Table%20-%20ALL_2027.pdf",
+      "note": "Top rate still 4.7%."
+    },
+    {
+      "topic": "NE 2027 rate statement",
+      "url": "https://governor.nebraska.gov/node/9779",
+      "note": "Governor's release: 4.55% in 2026, 3.99% in 2027."
+    }
+  ],
+  "states": [
+    {
+      "state": "Alabama",
+      "abbr": "AL",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.04,
+            "from": 500
+          },
+          {
+            "rate": 0.05,
+            "from": 3000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.04,
+            "from": 1000
+          },
+          {
+            "rate": 0.05,
+            "from": 6000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3000,
+        "married": 8500
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 1500,
+        "married": 3000,
+        "dependent": 1000
+      },
+      "notes": "Rates/brackets confirmed on the Alabama DOR FAQ page; standard deduction and exemption amounts are from Tax Foundation only. Standard deduction shown is the maximum: single $3,000 when AGI <= $25,499, reduced $25 per $500 of AGI above that to a floor of $2,500; MFJ $8,500 when AGI <= $25,999, reduced $175 per $500 to a floor of $5,000. Dependent exemption is $1,000 when AGI <= $50,000, $500 when AGI $50,001-$100,000, $300 above $100,000. Alabama allows a deduction for federal income tax paid. Starts from Alabama-defined income (not federal taxable income). Local occupational (payroll) taxes exist in some cities/counties (rates not researched).",
+      "verifiedAgainst": "https://www.revenue.alabama.gov/faqs/what-is-alabamas-individual-income-tax-rate/"
+    },
+    {
+      "state": "Alaska",
+      "abbr": "AK",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "Arizona",
+      "abbr": "AZ",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.025,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.025,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 0,
+        "married": 0,
+        "dependent": 100
+      },
+      "notes": "Flat 2.5%. Arizona's 2026 Form 140 instructions give a standard deduction of $16,100 single / $32,200 MFJ (equal to the federal 2026 amounts); Tax Foundation's table shows $8,350/$16,700 (see disagreements). The standard deduction can be increased by a percentage of charitable contributions for non-itemizers. No personal exemption; instead a nonrefundable dependent tax credit of $100 per dependent under 17 ($25 if 17 or older), phasing out above federal AGI $200,000 single / $400,000 MFJ (credit figures from Tax Foundation; the 2026 Form 140 instructions confirm the Dependent Tax Credit exists). No local income taxes.",
+      "verifiedAgainst": "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140_i.pdf"
+    },
+    {
+      "state": "Arkansas",
+      "abbr": "AR",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.02,
+            "from": 5600
+          },
+          {
+            "rate": 0.03,
+            "from": 11200
+          },
+          {
+            "rate": 0.034,
+            "from": 16000
+          },
+          {
+            "rate": 0.037,
+            "from": 26400
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.02,
+            "from": 5600
+          },
+          {
+            "rate": 0.03,
+            "from": 11200
+          },
+          {
+            "rate": 0.034,
+            "from": 16000
+          },
+          {
+            "rate": 0.037,
+            "from": 26400
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 2470,
+        "married": 4940
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 29,
+        "married": 58,
+        "dependent": 29
+      },
+      "notes": "Brackets shown are the 2026 standard table for net taxable income up to $94,700, taken from the DFA 2026 Form AR1000ES (post-special-session version) and the 2026 Arkansas Legislative Tax Handbook: 0% under $5,600, 2% $5,600-$11,199, 3% $11,200-$15,999, 3.4% $16,000-$26,399, 3.7% $26,400+. Acts 1 and 2 of 2026 (1st Ex. Sess.) cut the top rate from 3.9% to 3.7% retroactive to Jan 1, 2026. Taxpayers with net taxable income above $94,700 use a separate upper table (2% on roughly the first $4,700, 3.7% on the rest), with a bracket-adjustment lookup table for $94,701-$97,600 to smooth the cliff; the exact first-bracket threshold of the upper table could not be pinned down (see unverified). Brackets are the same for all filing statuses. Standard deduction is $2,470 per taxpayer. Personal exemption is a $29 tax credit per exemption. Arkansas uses its own income definition (not federal taxable income).",
+      "verifiedAgainst": "https://www.dfa.arkansas.gov/wp-content/uploads/2026_Final_AR1000ES_2.pdf"
+    },
+    {
+      "state": "California",
+      "abbr": "CA",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.01,
+            "from": 0
+          },
+          {
+            "rate": 0.02,
+            "from": 11456
+          },
+          {
+            "rate": 0.04,
+            "from": 27157
+          },
+          {
+            "rate": 0.06,
+            "from": 42861
+          },
+          {
+            "rate": 0.08,
+            "from": 59498
+          },
+          {
+            "rate": 0.093,
+            "from": 75197
+          },
+          {
+            "rate": 0.103,
+            "from": 384109
+          },
+          {
+            "rate": 0.113,
+            "from": 460927
+          },
+          {
+            "rate": 0.123,
+            "from": 768213
+          },
+          {
+            "rate": 0.133,
+            "from": 1000000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.01,
+            "from": 0
+          },
+          {
+            "rate": 0.02,
+            "from": 22912
+          },
+          {
+            "rate": 0.04,
+            "from": 54314
+          },
+          {
+            "rate": 0.06,
+            "from": 85722
+          },
+          {
+            "rate": 0.08,
+            "from": 118996
+          },
+          {
+            "rate": 0.093,
+            "from": 150394
+          },
+          {
+            "rate": 0.103,
+            "from": 768218
+          },
+          {
+            "rate": 0.113,
+            "from": 921854
+          },
+          {
+            "rate": 0.123,
+            "from": 1000000
+          },
+          {
+            "rate": 0.133,
+            "from": 1536426
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 5900,
+        "married": 11800
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 158,
+        "married": 316,
+        "dependent": 491
+      },
+      "notes": "2026 FTB Tax Rate Schedules X (single) and Y (MFJ). THE 1% MENTAL HEALTH SERVICES TAX ON TAXABLE INCOME OVER $1,000,000 IS ALREADY INCLUDED in the brackets above (the $1M threshold is NOT doubled for joint filers, so MFJ shows 12.3% from $1,000,000 = 11.3% + 1%, and 13.3% from $1,536,426 = 12.3% + 1%); do not add it again. Without the surtax the top statutory rate is 12.3% from $768,213 single / $1,536,426 MFJ. Standard deduction and exemption credits are the FTB 2026 indexed amounts (exemption credits are nonrefundable credits against tax, not deductions; dependent credit $491 each). Exemption credits phase out at high federal AGI (2026 thresholds not confirmed; 2025 were $252,203 single / $504,411 MFJ per Tax Foundation). California starts from federal AGI with state adjustments (federal standard deduction does NOT apply). Employee-paid SDI payroll tax applies to all wages with no wage ceiling (rate not verified here). No local income taxes.",
+      "verifiedAgainst": "https://www.ftb.ca.gov/forms/2026/2026-540-tax-rate-schedules.pdf"
+    },
+    {
+      "state": "Colorado",
+      "abbr": "CO",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.044,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.044,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Flat 4.4% of federal taxable income for 2026, so the federal standard deduction ($16,100 single / $32,200 MFJ for 2026) applies by conformity; no state personal exemption. The 4.4% current-law rate is confirmed in the state's 2026 Blue Book (fetched); the Colorado DOR site itself blocked direct fetching. Some Colorado cities levy flat-dollar occupational privilege taxes on workers (not researched). BIG 2027 CHANGE: Amendment 87 replaces the flat tax with graduated rates from tax year 2027 (see y2027 and changes2027).",
+      "verifiedAgainst": "https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.037,
+              "from": 0
+            },
+            {
+              "rate": 0.042,
+              "from": 25000
+            },
+            {
+              "rate": 0.044,
+              "from": 100000
+            },
+            {
+              "rate": 0.074,
+              "from": 500000
+            },
+            {
+              "rate": 0.079,
+              "from": 750000
+            },
+            {
+              "rate": 0.084,
+              "from": 1000000
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.037,
+              "from": 0
+            },
+            {
+              "rate": 0.042,
+              "from": 25000
+            },
+            {
+              "rate": 0.044,
+              "from": 100000
+            },
+            {
+              "rate": 0.074,
+              "from": 500000
+            },
+            {
+              "rate": 0.079,
+              "from": 750000
+            },
+            {
+              "rate": 0.084,
+              "from": 1000000
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 16600,
+          "married": 33200
+        },
+        "personalExemption": {
+          "kind": "none",
+          "single": 0,
+          "married": 0,
+          "dependent": 0
+        },
+        "notes": "Amendment 87 (approved Nov 2026): graduated tax on federal taxable income for tax years beginning on or after Jan 1, 2027; brackets are the same for every individual regardless of filing status and are NOT indexed for inflation. Rates/brackets are from the official 2026 Blue Book text of the measure. Passage (about 51.7%, certified Nov 27, 2026, governor's proclamation Dec 8, 2026) was confirmed only through secondary reporting (KPMG/EY/Bloomberg search excerpts); a lawsuit challenging the measure was reported. Standard deduction shown is the federal 2027 amount ($16,600/$33,200, as stated in Maine Revenue Services' 2027 schedule, which says Maine's deduction equals the federal amount) since Colorado starts from federal taxable income.",
+        "verifiedAgainst": "https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+      }
+    },
+    {
+      "state": "Connecticut",
+      "abbr": "CT",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.045,
+            "from": 10000
+          },
+          {
+            "rate": 0.055,
+            "from": 50000
+          },
+          {
+            "rate": 0.06,
+            "from": 100000
+          },
+          {
+            "rate": 0.065,
+            "from": 200000
+          },
+          {
+            "rate": 0.069,
+            "from": 250000
+          },
+          {
+            "rate": 0.0699,
+            "from": 500000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.045,
+            "from": 20000
+          },
+          {
+            "rate": 0.055,
+            "from": 100000
+          },
+          {
+            "rate": 0.06,
+            "from": 200000
+          },
+          {
+            "rate": 0.065,
+            "from": 400000
+          },
+          {
+            "rate": 0.069,
+            "from": 500000
+          },
+          {
+            "rate": 0.0699,
+            "from": 1000000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 15000,
+        "married": 24000,
+        "dependent": 0
+      },
+      "notes": "2026 Form CT-1040 instructions, Table B. No standard deduction. Personal exemption (Table A) is $15,000 single / $24,000 MFJ and phases out $1,000 per $1,000 of CT AGI above $30,000 single / $48,000 MFJ (gone at $44,000 / $71,000). No dependent exemption. A calculator must also apply: Table C 2% rate phase-out add-back (the 2% bracket is progressively taxed at 4.5% once CT AGI exceeds $56,500 single / $100,500 MFJ), Table D tax recapture (additional flat amounts once CT AGI exceeds $105,000 single / $210,000 MFJ, and again above $200,000 / $400,000, so high earners effectively pay the top rate on all income), and Table E personal tax credit (1%-75% of tax for low/moderate AGI). Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://portal.ct.gov/-/media/drs/forms/2026/income/2026-ct-1040-instructions_1226.pdf"
+    },
+    {
+      "state": "Delaware",
+      "abbr": "DE",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.022,
+            "from": 2000
+          },
+          {
+            "rate": 0.039,
+            "from": 5000
+          },
+          {
+            "rate": 0.048,
+            "from": 10000
+          },
+          {
+            "rate": 0.052,
+            "from": 20000
+          },
+          {
+            "rate": 0.0555,
+            "from": 25000
+          },
+          {
+            "rate": 0.066,
+            "from": 60000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.022,
+            "from": 2000
+          },
+          {
+            "rate": 0.039,
+            "from": 5000
+          },
+          {
+            "rate": 0.048,
+            "from": 10000
+          },
+          {
+            "rate": 0.052,
+            "from": 20000
+          },
+          {
+            "rate": 0.0555,
+            "from": 25000
+          },
+          {
+            "rate": 0.066,
+            "from": 60000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3250,
+        "married": 6500
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 110,
+        "married": 220,
+        "dependent": 110
+      },
+      "notes": "First $2,000 of taxable income is taxed at 0%. Same brackets for all filing statuses. Personal exemption is a $110 nonrefundable credit per exemption. Figures are from Tax Foundation; the Delaware Division of Revenue FAQ page confirms only the rate range (2.2% to 5.55% under $60,000, 6.6% at $60,000 and over). Starts from federal AGI. The City of Wilmington levies a local earned income (wage) tax on top (rate not researched).",
+      "verifiedAgainst": "https://revenue.delaware.gov/personal-income-tax-faqs/"
+    },
+    {
+      "state": "District of Columbia",
+      "abbr": "DC",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.04,
+            "from": 0
+          },
+          {
+            "rate": 0.06,
+            "from": 10000
+          },
+          {
+            "rate": 0.065,
+            "from": 40000
+          },
+          {
+            "rate": 0.085,
+            "from": 60000
+          },
+          {
+            "rate": 0.0925,
+            "from": 250000
+          },
+          {
+            "rate": 0.0975,
+            "from": 500000
+          },
+          {
+            "rate": 0.1075,
+            "from": 1000000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.04,
+            "from": 0
+          },
+          {
+            "rate": 0.06,
+            "from": 10000
+          },
+          {
+            "rate": 0.065,
+            "from": 40000
+          },
+          {
+            "rate": 0.085,
+            "from": 60000
+          },
+          {
+            "rate": 0.0925,
+            "from": 250000
+          },
+          {
+            "rate": 0.0975,
+            "from": 500000
+          },
+          {
+            "rate": 0.1075,
+            "from": 1000000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Rates/brackets confirmed on the DC OTR rate page (same schedule for all filing statuses). Standard deduction follows the federal amount by conformity ($16,100 single / $32,200 MFJ for 2026) per Tax Foundation; not separately confirmed on a DC source. No personal exemption. Starts from federal AGI.",
+      "verifiedAgainst": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates"
+    },
+    {
+      "state": "Florida",
+      "abbr": "FL",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "Georgia",
+      "abbr": "GA",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0499,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0499,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15000,
+        "married": 30000
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 0,
+        "married": 0,
+        "dependent": 5000
+      },
+      "notes": "HB 463 (signed May 11, 2026) cut the flat rate from 5.19% to 4.99% retroactive to Jan 1, 2026, raised the standard deduction to $15,000 (single, HOH, MFS) / $30,000 (MFJ) and raised the dependent exemption from $4,000 to $5,000. Tax Foundation's table (published before the law) still shows 5.19%, $12,000/$24,000 and $4,000 (see disagreements). No personal exemption for taxpayer/spouse; $5,000 deduction per dependent. Up to $1,750 each of overtime and tip income may be excluded. Starts from federal AGI. Further 0.125-point annual rate cuts (toward 3.99%) are contingent on revenue triggers. No local income taxes.",
+      "verifiedAgainst": "https://dor.georgia.gov/taxes/important-tax-updates"
+    },
+    {
+      "state": "Hawaii",
+      "abbr": "HI",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.014,
+            "from": 0
+          },
+          {
+            "rate": 0.032,
+            "from": 9600
+          },
+          {
+            "rate": 0.055,
+            "from": 14400
+          },
+          {
+            "rate": 0.064,
+            "from": 19200
+          },
+          {
+            "rate": 0.068,
+            "from": 24000
+          },
+          {
+            "rate": 0.072,
+            "from": 36000
+          },
+          {
+            "rate": 0.076,
+            "from": 48000
+          },
+          {
+            "rate": 0.079,
+            "from": 125000
+          },
+          {
+            "rate": 0.0825,
+            "from": 175000
+          },
+          {
+            "rate": 0.09,
+            "from": 225000
+          },
+          {
+            "rate": 0.1,
+            "from": 275000
+          },
+          {
+            "rate": 0.11,
+            "from": 325000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.014,
+            "from": 0
+          },
+          {
+            "rate": 0.032,
+            "from": 19200
+          },
+          {
+            "rate": 0.055,
+            "from": 28800
+          },
+          {
+            "rate": 0.064,
+            "from": 38400
+          },
+          {
+            "rate": 0.068,
+            "from": 48000
+          },
+          {
+            "rate": 0.072,
+            "from": 72000
+          },
+          {
+            "rate": 0.076,
+            "from": 96000
+          },
+          {
+            "rate": 0.079,
+            "from": 250000
+          },
+          {
+            "rate": 0.0825,
+            "from": 350000
+          },
+          {
+            "rate": 0.09,
+            "from": 450000
+          },
+          {
+            "rate": 0.1,
+            "from": 550000
+          },
+          {
+            "rate": 0.11,
+            "from": 650000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 8000,
+        "married": 16000
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 1144,
+        "married": 2288,
+        "dependent": 1144
+      },
+      "notes": "2026 Form N-11 instructions (Tax Rate Schedules I and II). Standard deduction rose to $8,000 single / $16,000 MFJ for 2026 under Act 46 (SLH 2024); Tax Foundation's table still shows $4,400/$8,800 (see disagreements). Personal exemption $1,144 per exemption (deduction). Hawaii uses its own definition of taxable income (federal standard deduction does not apply). No local income taxes. Act 24 (SLH 2026) changes rates/brackets from tax year 2027, including a new 13% top rate (see changes2027).",
+      "verifiedAgainst": "https://files.hawaii.gov/tax/forms/2026/n11ins.pdf"
+    },
+    {
+      "state": "Idaho",
+      "abbr": "ID",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.053,
+            "from": null
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.053,
+            "from": null
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Single 5.3% rate above a small inflation-indexed zero-rate amount. THE 2026 ZERO-BRACKET AMOUNT COULD NOT BE CONFIRMED (Idaho's 2026 forms were not yet published when checked), so the 'from' of the 5.3% bracket is null; the 2025 amounts were $4,811 single / $9,622 MFJ (Idaho State Tax Commission rate-schedule page and 2025 instructions), and Tax Foundation's 2026 table also just repeats those 2025 figures. The 5.3% rate is confirmed for 2026 by the Tax Commission's July 2026 withholding table. Idaho starts from federal taxable income concepts: standard deduction equals the federal amount ($16,100 single / $32,200 MFJ for 2026; the withholding table uses the same figures). No personal exemption (a nonrefundable child tax credit exists). No local income taxes.",
+      "verifiedAgainst": "https://tax.idaho.gov/wp-content/uploads/pubs/EPB00744/EPB00744_07-23-2026.pdf"
+    },
+    {
+      "state": "Illinois",
+      "abbr": "IL",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0495,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0495,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 2925,
+        "married": 5850,
+        "dependent": 2925
+      },
+      "notes": "Flat 4.95% of net income. No standard deduction. Exemption allowance $2,925 per person for 2026 (IDOR Informational Bulletin FY 2026-15), plus $1,000 each for age 65+/blind; the exemption is not allowed if federal AGI exceeds $250,000 ($500,000 MFJ). Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/bulletins/documents/2026/fy-2026-15.pdf"
+    },
+    {
+      "state": "Indiana",
+      "abbr": "IN",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0295,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0295,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 1000,
+        "married": 2000,
+        "dependent": 1000
+      },
+      "notes": "Flat 2.95% for 2026 (Indiana DOR rates page). No standard deduction. $1,000 exemption per person; qualifying dependent children get an additional $1,500 (so $2,500 per dependent child; $3,000 additional in the first year a child is claimed). Starts from federal AGI. EVERY county levies a local income tax on top (rates by county are listed in Departmental Notice #1), based on county of residence/work on Jan 1.",
+      "verifiedAgainst": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+      "y2027": {
+        "type": "flat",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.029,
+              "from": 0
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.029,
+              "from": 0
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 0,
+          "married": 0
+        },
+        "personalExemption": {
+          "kind": "deduction",
+          "single": 1000,
+          "married": 2000,
+          "dependent": 1000
+        },
+        "notes": "State rate is 2.90% for 2027 (Departmental Notice #1, effective Jan 1, 2027, which also confirms the $1,000 personal and additional $1,500 dependent exemptions). County income taxes continue; several county rates changed Jan 1, 2027.",
+        "verifiedAgainst": "https://www.in.gov/dor/files/dn01.pdf"
+      }
+    },
+    {
+      "state": "Iowa",
+      "abbr": "IA",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.038,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.038,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 40,
+        "married": 80,
+        "dependent": 40
+      },
+      "notes": "Flat 3.8% for 2026. Iowa starts from federal taxable income, so the federal standard deduction applies ($16,100 single / $32,200 MFJ for 2026). Personal exemption is a $40 credit per exemption. The Iowa DOR site blocked direct fetching; the 3.8% 2026 rate was seen only in search-result excerpts of the Department's Oct 21, 2025 press release (URL below); other figures are from Tax Foundation. Some school districts levy an income surtax and Appanoose County an EMS surtax on top of state tax.",
+      "verifiedAgainst": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates"
+    },
+    {
+      "state": "Kansas",
+      "abbr": "KS",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.052,
+            "from": 0
+          },
+          {
+            "rate": 0.0558,
+            "from": 23000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.052,
+            "from": 0
+          },
+          {
+            "rate": 0.0558,
+            "from": 46000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3605,
+        "married": 8240
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 9160,
+        "married": 18320,
+        "dependent": 2320
+      },
+      "notes": "2026 Kansas individual income tax booklet (IP-26). Personal exemption allowance $9,160 single / $18,320 MFJ plus $2,320 per dependent. Starts from federal AGI. No local tax on wages (some localities tax interest/dividends).",
+      "verifiedAgainst": "https://www.ksrevenue.gov/pdf/ip26.pdf"
+    },
+    {
+      "state": "Kentucky",
+      "abbr": "KY",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.035,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.035,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3360,
+        "married": 3360
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Flat 3.5% for 2026. Standard deduction $3,360 per return (NOT doubled for joint filers; married couples commonly file separately on a combined return so each spouse gets $3,360). No personal exemption. Starts from federal AGI. Many cities/counties levy local occupational license (payroll) taxes on wages (rates not researched).",
+      "verifiedAgainst": "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx",
+      "y2027": {
+        "type": "flat",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.035,
+              "from": 0
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.035,
+              "from": 0
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 3470,
+          "married": 3470
+        },
+        "personalExemption": {
+          "kind": "none",
+          "single": 0,
+          "married": 0,
+          "dependent": 0
+        },
+        "notes": "Kentucky's 2027 withholding formula uses the 3.5% flat rate and a $3,470 standard deduction (no rate cut for 2027).",
+        "verifiedAgainst": "https://revenue.ky.gov/Forms/2027%20Withholding%20Comp%20Formula%2042A003%20TCF.pdf"
+      }
+    },
+    {
+      "state": "Louisiana",
+      "abbr": "LA",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.03,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.03,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 12875,
+        "married": 25750
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Flat 3% (Louisiana DOR FAQ, effective for periods beginning on or after Jan 1, 2025). The 2026 standard deduction of $12,875 single / $25,750 MFJ-HOH is from Tax Foundation (the base $12,500 is indexed annually); the Louisiana DOR pages fetched confirm only the $12,500 base amount and that joint/HOH is double, not the 2026 indexed figure. No personal or dependent exemptions. Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/what-are-the-individual-income-tax-rates-and-brackets/"
+    },
+    {
+      "state": "Maine",
+      "abbr": "ME",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.058,
+            "from": 0
+          },
+          {
+            "rate": 0.0675,
+            "from": 27400
+          },
+          {
+            "rate": 0.0715,
+            "from": 64850
+          },
+          {
+            "rate": 0.0915,
+            "from": 1000000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.058,
+            "from": 0
+          },
+          {
+            "rate": 0.0675,
+            "from": 54850
+          },
+          {
+            "rate": 0.0715,
+            "from": 129750
+          },
+          {
+            "rate": 0.0915,
+            "from": 1500000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15700,
+        "married": 31400
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 5300,
+        "married": 10600,
+        "dependent": 0
+      },
+      "notes": "Maine Revenue Services 2026 Individual Income Tax Rates (revised May 20, 2026). THE NEW 2% INCOME TAX SURCHARGE (tax years from 2026) on Maine taxable income above $1,000,000 single / $1,500,000 MFJ-HOH ($750,000 MFS) IS ALREADY INCLUDED in the brackets above as the 9.15% bracket (7.15% + 2%); do not add it again. Standard deduction for 2026 is $15,700 single / $31,400 MFJ (Maine's own indexed amount for 2026, not the federal $16,100/$32,200) and it phases out for high-income taxpayers (2025 phase-out began at $100,000 single / $200,050 MFJ; 2026 thresholds not confirmed). Personal exemption $5,300 for taxpayer and spouse only, with a high-income phase-out; dependents get a refundable dependent tax credit instead of an exemption (about $305 per dependent, $610 if age 5 or under, per 2025 figures; 2026 amount not confirmed), hence dependent = 0 here. Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://www1.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.058,
+              "from": 0
+            },
+            {
+              "rate": 0.0675,
+              "from": 28250
+            },
+            {
+              "rate": 0.0715,
+              "from": 66850
+            },
+            {
+              "rate": 0.0915,
+              "from": 1030400
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.058,
+              "from": 0
+            },
+            {
+              "rate": 0.0675,
+              "from": 56500
+            },
+            {
+              "rate": 0.0715,
+              "from": 133750
+            },
+            {
+              "rate": 0.0915,
+              "from": 1545600
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 16600,
+          "married": 33200
+        },
+        "personalExemption": {
+          "kind": "deduction",
+          "single": 5450,
+          "married": 10900,
+          "dependent": 0
+        },
+        "notes": "Maine Revenue Services 2027 Individual Income Tax Rates (Nov 5, 2026). 2% surcharge above $1,030,400 single / $1,545,600 MFJ-HOH ($772,800 MFS) is already included as the 9.15% bracket. For 2027 the Maine standard deduction equals the federal standard deduction ($16,600 single / $33,200 MFJ). Personal exemption $5,450 (taxpayer and spouse); dependents receive a credit, not an exemption.",
+        "verifiedAgainst": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2027.pdf"
+      }
+    },
+    {
+      "state": "Maryland",
+      "abbr": "MD",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.03,
+            "from": 1000
+          },
+          {
+            "rate": 0.04,
+            "from": 2000
+          },
+          {
+            "rate": 0.0475,
+            "from": 3000
+          },
+          {
+            "rate": 0.05,
+            "from": 100000
+          },
+          {
+            "rate": 0.0525,
+            "from": 125000
+          },
+          {
+            "rate": 0.055,
+            "from": 150000
+          },
+          {
+            "rate": 0.0575,
+            "from": 250000
+          },
+          {
+            "rate": 0.0625,
+            "from": 500000
+          },
+          {
+            "rate": 0.065,
+            "from": 1000000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.03,
+            "from": 1000
+          },
+          {
+            "rate": 0.04,
+            "from": 2000
+          },
+          {
+            "rate": 0.0475,
+            "from": 3000
+          },
+          {
+            "rate": 0.05,
+            "from": 150000
+          },
+          {
+            "rate": 0.0525,
+            "from": 175000
+          },
+          {
+            "rate": 0.055,
+            "from": 225000
+          },
+          {
+            "rate": 0.0575,
+            "from": 300000
+          },
+          {
+            "rate": 0.0625,
+            "from": 600000
+          },
+          {
+            "rate": 0.065,
+            "from": 1200000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 3400,
+        "married": 6850
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 3200,
+        "married": 6400,
+        "dependent": 3200
+      },
+      "notes": "2026 Maryland resident booklet (Form 502 instructions). Standard deduction is a flat $3,400 single/MFS/dependent and $6,850 MFJ/HOH/surviving spouse for 2026 (the Comptroller's 2026 estimated-tax worksheet and Tax Foundation show the 2025 amounts $3,350/$6,700; see disagreements). Personal exemption $3,200 each, reduced with federal AGI: single $1,600 at $100,001-$125,000, $800 at $125,001-$150,000, $0 above $150,000; joint $3,200 up to $150,000, $1,600 at $150,001-$175,000, $800 at $175,001-$200,000, $0 above $200,000. EVERY county and Baltimore City levies a local income tax collected on the state return (2.25% to 3.30% of Maryland taxable income in 2026; a few counties use graduated local rates). A 2% surtax applies to net capital gains when federal AGI exceeds $350,000. Starts from federal AGI.",
+      "verifiedAgainst": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/2026/resident-booklet.pdf"
+    },
+    {
+      "state": "Massachusetts",
+      "abbr": "MA",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.05,
+            "from": 0
+          },
+          {
+            "rate": 0.09,
+            "from": 1107750
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.05,
+            "from": 0
+          },
+          {
+            "rate": 0.09,
+            "from": 1107750
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 4400,
+        "married": 8800,
+        "dependent": 1000
+      },
+      "notes": "5% flat rate on most income. THE 4% SURTAX on taxable income over $1,107,750 (2026 inflation-adjusted threshold; same threshold for joint filers) IS ALREADY INCLUDED as the 9% bracket; do not add it again. Tax Foundation's table shows the 2025 threshold $1,083,150 (see disagreements). No standard deduction. Personal exemption $4,400 single / $8,800 MFJ ($6,800 HOH), $1,000 per dependent, $700 age 65+. Employee share of Paid Family and Medical Leave payroll contribution also comes out of wages. mass.gov blocked direct fetching (HTTP 403), so these 2026 figures were confirmed only from search-result excerpts of mass.gov pages (Tax Rates page, draft 2026 Form 1 and Schedule 4% Surtax, 2026 Form 1-ES). No local income taxes.",
+      "verifiedAgainst": "https://www.mass.gov/info-details/tax-rates"
+    },
+    {
+      "state": "Michigan",
+      "abbr": "MI",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0425,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0425,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 5900,
+        "married": 11800,
+        "dependent": 5900
+      },
+      "notes": "Flat 4.25% for tax year 2026 (Treasury notice of April 15, 2026: no formula rate reduction). No standard deduction (an age-based deduction exists for older taxpayers). Personal exemption $5,900 per person for 2026. Starts from federal AGI. A number of Michigan cities (e.g. Detroit) levy city income taxes on top (rates not researched).",
+      "verifiedAgainst": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information"
+    },
+    {
+      "state": "Minnesota",
+      "abbr": "MN",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0535,
+            "from": 0
+          },
+          {
+            "rate": 0.068,
+            "from": 33310
+          },
+          {
+            "rate": 0.0785,
+            "from": 109430
+          },
+          {
+            "rate": 0.0985,
+            "from": 203150
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0535,
+            "from": 0
+          },
+          {
+            "rate": 0.068,
+            "from": 48700
+          },
+          {
+            "rate": 0.0785,
+            "from": 193480
+          },
+          {
+            "rate": 0.0985,
+            "from": 337930
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15300,
+        "married": 30600
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 0,
+        "married": 0,
+        "dependent": 5300
+      },
+      "notes": "Minnesota Department of Revenue 2026 rates/brackets and standard deduction pages. Standard deduction $15,300 single / $30,600 MFJ ($23,000 HOH), reduced for high incomes (worksheet required when AGI exceeds $238,950, or $119,475 MFS). No personal exemption for taxpayer/spouse; dependent exemption $5,300 per dependent, phased out at high AGI (disallowed-exemption thresholds begin around $244,500 single / $366,700 MFJ). Starts from federal AGI (Minnesota has its own standard deduction). A 1% surtax applies to net investment income above $1,000,000. No local income taxes.",
+      "verifiedAgainst": "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.0535,
+              "from": 0
+            },
+            {
+              "rate": 0.068,
+              "from": 34390
+            },
+            {
+              "rate": 0.0785,
+              "from": 112980
+            },
+            {
+              "rate": 0.0985,
+              "from": 209740
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.0535,
+              "from": 0
+            },
+            {
+              "rate": 0.068,
+              "from": 50280
+            },
+            {
+              "rate": 0.0785,
+              "from": 199750
+            },
+            {
+              "rate": 0.0985,
+              "from": 348890
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 15800,
+          "married": 31600
+        },
+        "personalExemption": {
+          "kind": "deduction",
+          "single": 0,
+          "married": 0,
+          "dependent": 5500
+        },
+        "notes": "Minnesota DOR 2027 brackets and inflation-adjusted amounts (Dec 2026): standard deduction $15,800 single / $31,600 MFJ ($23,750 HOH); dependent exemption $5,500; standard deduction limitation begins at AGI $252,350 ($126,175 MFS).",
+        "verifiedAgainst": "https://www.revenue.state.mn.us/sites/default/files/2026-12/inflation-adjusted-amounts-2027.pdf"
+      }
+    },
+    {
+      "state": "Mississippi",
+      "abbr": "MS",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.04,
+            "from": 10000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.04,
+            "from": 10000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 2300,
+        "married": 4600
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 6000,
+        "married": 12000,
+        "dependent": 1500
+      },
+      "notes": "First $10,000 of taxable income is taxed at 0%; the excess is taxed at 4% for 2026 (Mississippi DOR). Same $10,000 threshold for all filing statuses. Standard deduction $2,300 single / $4,600 MFJ ($3,400 head of family). Exemptions $6,000 single / $12,000 MFJ ($8,000 head of family), $1,500 per dependent. Mississippi uses its own income definition. No local income taxes.",
+      "verifiedAgainst": "https://www.dor.ms.gov/individual/tax-rates",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.0,
+              "from": 0
+            },
+            {
+              "rate": 0.0375,
+              "from": 10000
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.0,
+              "from": 0
+            },
+            {
+              "rate": 0.0375,
+              "from": 10000
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 2300,
+          "married": 4600
+        },
+        "personalExemption": {
+          "kind": "deduction",
+          "single": 6000,
+          "married": 12000,
+          "dependent": 1500
+        },
+        "notes": "Rate on taxable income over $10,000 falls to 3.75% for tax year 2027 (Mississippi DOR rate table; House Bill 1 of 2025). Standard deduction and exemption amounts are the statutory amounts listed on the same DOR page, which are not indexed.",
+        "verifiedAgainst": "https://www.dor.ms.gov/individual/tax-rates"
+      }
+    },
+    {
+      "state": "Missouri",
+      "abbr": "MO",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.02,
+            "from": 1348
+          },
+          {
+            "rate": 0.025,
+            "from": 2696
+          },
+          {
+            "rate": 0.03,
+            "from": 4044
+          },
+          {
+            "rate": 0.035,
+            "from": 5392
+          },
+          {
+            "rate": 0.04,
+            "from": 6740
+          },
+          {
+            "rate": 0.045,
+            "from": 8088
+          },
+          {
+            "rate": 0.047,
+            "from": 9436
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.02,
+            "from": 1348
+          },
+          {
+            "rate": 0.025,
+            "from": 2696
+          },
+          {
+            "rate": 0.03,
+            "from": 4044
+          },
+          {
+            "rate": 0.035,
+            "from": 5392
+          },
+          {
+            "rate": 0.04,
+            "from": 6740
+          },
+          {
+            "rate": 0.045,
+            "from": 8088
+          },
+          {
+            "rate": 0.047,
+            "from": 9436
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Missouri DOR 2026 tax-year changes page. First $1,348 of Missouri taxable income is taxed at 0%; top rate 4.7% above $9,436. Same brackets for all filing statuses. Standard deduction equals the federal amount ($16,100 single / $32,200 married filing combined for 2026). No personal exemption. A limited deduction for federal income tax paid is allowed (phased out by income). Starts from federal AGI. Kansas City and St. Louis levy a local earnings tax on wages (rate not researched).",
+      "verifiedAgainst": "https://dor.mo.gov/taxation/individual/tax-types/income/year-changes/"
+    },
+    {
+      "state": "Montana",
+      "abbr": "MT",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.047,
+            "from": 0
+          },
+          {
+            "rate": 0.0565,
+            "from": 47500
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.047,
+            "from": 0
+          },
+          {
+            "rate": 0.0565,
+            "from": 95000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Montana DOR HB 337 page: 2026 ordinary-income rates 4.7% up to $47,500 single / $95,000 MFJ ($71,250 HOH), 5.65% above. Montana starts from federal taxable income, so the federal standard deduction applies ($16,100 single / $32,200 MFJ for 2026); no state personal exemption. Net long-term capital gains are taxed at lower rates (3.0% / 4.1%). No local income taxes.",
+      "verifiedAgainst": "https://revenue.mt.gov/news/recent-news/HB-337",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.047,
+              "from": 0
+            },
+            {
+              "rate": 0.054,
+              "from": 65000
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.047,
+              "from": 0
+            },
+            {
+              "rate": 0.054,
+              "from": 130000
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 16600,
+          "married": 33200
+        },
+        "personalExemption": {
+          "kind": "none",
+          "single": 0,
+          "married": 0,
+          "dependent": 0
+        },
+        "notes": "HB 337 fully phased in for 2027: 4.7% up to $65,000 single / $130,000 MFJ ($97,500 HOH), 5.4% above (Montana DOR). Standard deduction shown is the federal 2027 amount ($16,600/$33,200, per Maine Revenue Services' 2027 schedule which states its deduction equals the federal amount) because Montana starts from federal taxable income.",
+        "verifiedAgainst": "https://revenue.mt.gov/news/recent-news/HB-337"
+      }
+    },
+    {
+      "state": "Nebraska",
+      "abbr": "NE",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0246,
+            "from": 0
+          },
+          {
+            "rate": 0.0351,
+            "from": 4130
+          },
+          {
+            "rate": 0.0455,
+            "from": 24760
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0246,
+            "from": 0
+          },
+          {
+            "rate": 0.0351,
+            "from": 8250
+          },
+          {
+            "rate": 0.0455,
+            "from": 49530
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 8850,
+        "married": 17700
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 176,
+        "married": 352,
+        "dependent": 176
+      },
+      "notes": "Top rate 4.55% for 2026 (the statutory third and fourth brackets both carry 4.55%, so they are merged here). Brackets cross-checked arithmetically against the Nebraska DOR 2026 Tax Table worksheet ($3,333 + 4.55% over $79,860 single; $3,032 + 4.55% over $79,860 MFJ). Standard deduction $8,850 single / $17,700 MFJ and the $176 personal exemption credit (per exemption, nonrefundable) are from Tax Foundation and search excerpts of Nebraska DOR 2026 forms. Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/2026/2026_tax_tables.pdf",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.0246,
+              "from": 0
+            },
+            {
+              "rate": 0.0351,
+              "from": 4270
+            },
+            {
+              "rate": 0.0399,
+              "from": 25570
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.0246,
+              "from": 0
+            },
+            {
+              "rate": 0.0351,
+              "from": 8520
+            },
+            {
+              "rate": 0.0399,
+              "from": 51150
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 9100,
+          "married": 18200
+        },
+        "personalExemption": {
+          "kind": "credit",
+          "single": 181,
+          "married": 362,
+          "dependent": 181
+        },
+        "notes": "From the Nebraska DOR DRAFT 2027 Form 1040N-ES (8-014-2026, Rev. 9-2026): top rate falls to 3.99% (third and fourth brackets both 3.99%, merged here); standard deduction $9,100 single / $18,200 MFJ; personal exemption credit $181. Draft form; confirm against the final 2027 forms.",
+        "verifiedAgainst": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/drafts/f_1040n-es.pdf"
+      }
+    },
+    {
+      "state": "Nevada",
+      "abbr": "NV",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "New Hampshire",
+      "abbr": "NH",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No tax on wages (listed by Tax Foundation as having no individual income tax).",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "New Jersey",
+      "abbr": "NJ",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.014,
+            "from": 0
+          },
+          {
+            "rate": 0.0175,
+            "from": 20000
+          },
+          {
+            "rate": 0.035,
+            "from": 35000
+          },
+          {
+            "rate": 0.05525,
+            "from": 40000
+          },
+          {
+            "rate": 0.0637,
+            "from": 75000
+          },
+          {
+            "rate": 0.0897,
+            "from": 500000
+          },
+          {
+            "rate": 0.1075,
+            "from": 1000000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.014,
+            "from": 0
+          },
+          {
+            "rate": 0.0175,
+            "from": 20000
+          },
+          {
+            "rate": 0.0245,
+            "from": 50000
+          },
+          {
+            "rate": 0.035,
+            "from": 70000
+          },
+          {
+            "rate": 0.05525,
+            "from": 80000
+          },
+          {
+            "rate": 0.0637,
+            "from": 150000
+          },
+          {
+            "rate": 0.0897,
+            "from": 500000
+          },
+          {
+            "rate": 0.1075,
+            "from": 1000000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 1000,
+        "married": 2000,
+        "dependent": 1500
+      },
+      "notes": "2026 NJ-1040 Tax Rate Schedules (Table A single/MFS, Table B MFJ/HOH/surviving spouse). The state schedule rate is 5.525% (Tax Foundation rounds it to 5.53%). No standard deduction. Personal exemption $1,000 per taxpayer/spouse, $1,500 per dependent (+$1,000 for a dependent full-time college student under 22; +$1,000 each for age 65+ or blind/disabled). New Jersey uses its own gross-income definition (no federal deductions). Employee SDI/FLI/unemployment payroll contributions also come out of wages (rates not researched).",
+      "verifiedAgainst": "https://www.nj.gov/treasury/taxation/pdf/current/1040i.pdf"
+    },
+    {
+      "state": "New Mexico",
+      "abbr": "NM",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.015,
+            "from": 0
+          },
+          {
+            "rate": 0.032,
+            "from": 5500
+          },
+          {
+            "rate": 0.043,
+            "from": 16500
+          },
+          {
+            "rate": 0.047,
+            "from": 33500
+          },
+          {
+            "rate": 0.049,
+            "from": 66500
+          },
+          {
+            "rate": 0.059,
+            "from": 210000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.015,
+            "from": 0
+          },
+          {
+            "rate": 0.032,
+            "from": 8000
+          },
+          {
+            "rate": 0.043,
+            "from": 25000
+          },
+          {
+            "rate": 0.047,
+            "from": 50000
+          },
+          {
+            "rate": 0.049,
+            "from": 100000
+          },
+          {
+            "rate": 0.059,
+            "from": 315000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 0,
+        "married": 0,
+        "dependent": 4000
+      },
+      "notes": "Tax Foundation only (not cross-checked against a New Mexico TRD rate schedule). New Mexico starts from federal taxable income concepts, so the federal standard deduction applies ($16,100 single / $32,200 MFJ for 2026). No personal exemption for taxpayer/spouse; a $4,000 deduction is allowed for each dependent EXCEPT the first (in lieu of the suspended federal exemption). A low- and middle-income exemption of up to $2,500 per exemption is available below AGI limits ($36,667 single / $55,000 MFJ, per the TRD overview page). No local income taxes.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "New York",
+      "abbr": "NY",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.039,
+            "from": 0
+          },
+          {
+            "rate": 0.044,
+            "from": 8500
+          },
+          {
+            "rate": 0.0515,
+            "from": 11700
+          },
+          {
+            "rate": 0.054,
+            "from": 13900
+          },
+          {
+            "rate": 0.059,
+            "from": 80650
+          },
+          {
+            "rate": 0.0685,
+            "from": 215400
+          },
+          {
+            "rate": 0.0965,
+            "from": 1077550
+          },
+          {
+            "rate": 0.103,
+            "from": 5000000
+          },
+          {
+            "rate": 0.109,
+            "from": 25000000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.039,
+            "from": 0
+          },
+          {
+            "rate": 0.044,
+            "from": 17150
+          },
+          {
+            "rate": 0.0515,
+            "from": 23600
+          },
+          {
+            "rate": 0.054,
+            "from": 27900
+          },
+          {
+            "rate": 0.059,
+            "from": 161550
+          },
+          {
+            "rate": 0.0685,
+            "from": 323200
+          },
+          {
+            "rate": 0.0965,
+            "from": 2155350
+          },
+          {
+            "rate": 0.103,
+            "from": 5000000
+          },
+          {
+            "rate": 0.109,
+            "from": 25000000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 8000,
+        "married": 16050
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 0,
+        "married": 0,
+        "dependent": 1000
+      },
+      "notes": "2026 Form IT-201 instructions (NYS tax rate schedule and standard deduction table). 2026 is the first year of a two-year rate reduction on the lower brackets (fully implemented in 2027). Standard deduction $8,000 single / $16,050 MFJ ($11,200 HOH). No personal exemption for taxpayer/spouse; $1,000 exemption per dependent. TAX BENEFIT RECAPTURE: when NY AGI exceeds $107,650 a tax computation worksheet phases out the benefit of the lower brackets, so high earners pay a flat rate on all taxable income. Starts from federal AGI. Local income taxes on top: New York City resident income tax (own rate schedule in the IT-201 instructions), Yonkers resident surcharge and Yonkers nonresident earnings tax; MCTMT applies to self-employment income in the MTA district.",
+      "verifiedAgainst": "https://www.tax.ny.gov/forms/html-instructions/2026/it/it201i-2026.htm"
+    },
+    {
+      "state": "North Carolina",
+      "abbr": "NC",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0399,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0399,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 12750,
+        "married": 25500
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Flat 3.99% for tax year 2026 (NCDOR; G.S. 105-153.7). Standard deduction $12,750 single / $25,500 MFJ ($19,125 HOH); zero if not eligible for a federal standard deduction. No personal exemption (North Carolina has a separate income-limited child deduction, not researched). Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://www.ncdor.gov/taxes-forms/tax-rate-schedules",
+      "y2027": {
+        "type": "flat",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.0349,
+              "from": 0
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.0349,
+              "from": 0
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 12750,
+          "married": 25500
+        },
+        "personalExemption": {
+          "kind": "none",
+          "single": 0,
+          "married": 0,
+          "dependent": 0
+        },
+        "notes": "Session Law 2026-41 replaced the revenue triggers with a fixed schedule: 3.49% for tax years 2027-2029 (G.S. 105-153.7 as amended; NCDOR 2027 withholding publication NC-30, which withholds at 3.59%). Standard deduction amounts are the statutory amounts in G.S. 105-153.5 ($12,750 single / $25,500 MFJ), unchanged.",
+        "verifiedAgainst": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-153.7.html"
+      }
+    },
+    {
+      "state": "North Dakota",
+      "abbr": "ND",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.0195,
+            "from": 49575
+          },
+          {
+            "rate": 0.025,
+            "from": 250400
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.0195,
+            "from": 82800
+          },
+          {
+            "rate": 0.025,
+            "from": 304850
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 16100,
+        "married": 32200
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "2026 Form ND-1ES tax rate schedules: 0% up to $49,575 single / $82,800 MFJ, then 1.95%, then 2.5% above $250,400 single / $304,850 MFJ. Tax Foundation's table shows the 2025 thresholds (see disagreements). North Dakota starts from federal taxable income, so the federal standard deduction applies ($16,100 single / $32,200 MFJ for 2026); no state personal exemption. No local income taxes.",
+      "verifiedAgainst": "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2025-iit/28709-form-nd-1es-2026.pdf"
+    },
+    {
+      "state": "Ohio",
+      "abbr": "OH",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.0275,
+            "from": 26050
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.0275,
+            "from": 26050
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 2400,
+        "married": 4800,
+        "dependent": 2400
+      },
+      "notes": "2026: single 2.75% rate on Ohio taxable nonbusiness income above $26,050 (same for all filing statuses), per the Ohio Department of Taxation DRAFT 2026 IT 1040 booklet. IMPORTANT QUIRK: income of $26,050 or less owes $0, but once taxable nonbusiness income exceeds $26,050 the tax is $332.00 PLUS 2.75% of the excess over $26,050 (i.e. a $332 step at the threshold), so a pure marginal-bracket calculation understates tax by $332 for anyone above $26,050. No standard deduction. Personal exemption depends on modified AGI: $2,400 per exemption at MAGI $40,000 or less, $2,150 at $40,001-$80,000, $1,900 at $80,001-$499,999, $0 at $500,000 or more. Bracket and exemption inflation indexing is suspended for 2025-2026. Business income is taxed separately at a flat 3% above a deduction. Starts from federal AGI. Local taxes on top are significant: most municipalities levy income tax on wages and many school districts levy a school district income tax (rates not researched).",
+      "verifiedAgainst": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/DRAFTS/2026/it1040-booklet-draft.pdf"
+    },
+    {
+      "state": "Oklahoma",
+      "abbr": "OK",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.025,
+            "from": 3750
+          },
+          {
+            "rate": 0.035,
+            "from": 4900
+          },
+          {
+            "rate": 0.045,
+            "from": 7200
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0,
+            "from": 0
+          },
+          {
+            "rate": 0.025,
+            "from": 7500
+          },
+          {
+            "rate": 0.035,
+            "from": 9800
+          },
+          {
+            "rate": 0.045,
+            "from": 14400
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 6350,
+        "married": 12700
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 1000,
+        "married": 2000,
+        "dependent": 1000
+      },
+      "notes": "2026 Form 511 packet (top rate cut to 4.5%; tax table shows $0 tax below $3,750 single / $7,500 joint). HB 2764 (2025) collapsed six brackets into three from tax year 2026. Standard deduction $6,350 single/MFS, $12,700 MFJ ($9,350 HOH). $1,000 exemption per person. Starts from federal AGI. No local income taxes. Future 0.25-point cuts depend on revenue triggers certified by the State Board of Equalization.",
+      "verifiedAgainst": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-Pkt.pdf"
+    },
+    {
+      "state": "Oregon",
+      "abbr": "OR",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0475,
+            "from": 0
+          },
+          {
+            "rate": 0.0675,
+            "from": 4550
+          },
+          {
+            "rate": 0.0875,
+            "from": 11400
+          },
+          {
+            "rate": 0.099,
+            "from": 125000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0475,
+            "from": 0
+          },
+          {
+            "rate": 0.0675,
+            "from": 9100
+          },
+          {
+            "rate": 0.0875,
+            "from": 22800
+          },
+          {
+            "rate": 0.099,
+            "from": 250000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 2910,
+        "married": 5820
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 263,
+        "married": 526,
+        "dependent": 263
+      },
+      "notes": "2026 Form OR-40 instructions (Rev. 10-20-26) and 2026 Publication OR-ESTIMATE tax rate charts S and J. Standard deduction $2,910 single / $5,820 MFJ (+$1,200 single or +$1,000 per spouse if 65+/blind). Exemption credit is $263 per exemption for 2026 (Tax Foundation shows the 2025 amount, $256; see disagreements) and is NOT allowed if federal AGI exceeds $100,000 (single/MFS) or $200,000 (all others). Oregon allows a subtraction for federal income tax liability of up to $8,750 ($4,375 MFS), phased out above AGI $125,000 single / $250,000 joint. Starts from federal taxable income concepts with Oregon's own standard deduction. Also relevant to paychecks (rates not researched): Oregon statewide transit tax, and in the Portland area the Metro Supportive Housing Services and Multnomah County Preschool for All income taxes on higher earners.",
+      "verifiedAgainst": "https://www.oregon.gov/dor/forms/FormsPubs/form-or-40-inst_101-040-1_2026.pdf"
+    },
+    {
+      "state": "Pennsylvania",
+      "abbr": "PA",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0307,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0307,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "Flat 3.07% on taxable compensation with no standard deduction or personal exemption (Pennsylvania DOR). Pennsylvania uses its own income classes (no federal deductions; 401(k) deferrals are taxable). Local Earned Income Taxes apply in most municipalities on top (including the Philadelphia wage tax), plus a small flat Local Services Tax in many places (rates not researched).",
+      "verifiedAgainst": "https://www.pa.gov/agencies/revenue/resources/tax-rates"
+    },
+    {
+      "state": "Rhode Island",
+      "abbr": "RI",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0375,
+            "from": 0
+          },
+          {
+            "rate": 0.0475,
+            "from": 82050
+          },
+          {
+            "rate": 0.0599,
+            "from": 186450
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0375,
+            "from": 0
+          },
+          {
+            "rate": 0.0475,
+            "from": 82050
+          },
+          {
+            "rate": 0.0599,
+            "from": 186450
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 11200,
+        "married": 22400
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 5250,
+        "married": 10500,
+        "dependent": 5250
+      },
+      "notes": "Rhode Island Division of Taxation inflation-adjustment advisories (ADV 2025-22 for 2026; amounts repeated in ADV 2026-24). One uniform rate schedule for all filing statuses. Standard deduction $11,200 single / $22,400 MFJ ($16,800 HOH); personal and dependency exemption $5,250 each. Standard deduction and exemptions phase out between modified federal AGI of $261,000 and $290,800 (none above $290,800). Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-11/ADV_2026_24_Inflation_Adjustments.pdf",
+      "y2027": {
+        "type": "graduated",
+        "brackets": {
+          "single": [
+            {
+              "rate": 0.0375,
+              "from": 0
+            },
+            {
+              "rate": 0.0475,
+              "from": 84700
+            },
+            {
+              "rate": 0.0599,
+              "from": 192550
+            },
+            {
+              "rate": 0.0699,
+              "from": 1000000
+            }
+          ],
+          "married": [
+            {
+              "rate": 0.0375,
+              "from": 0
+            },
+            {
+              "rate": 0.0475,
+              "from": 84700
+            },
+            {
+              "rate": 0.0599,
+              "from": 192550
+            },
+            {
+              "rate": 0.0699,
+              "from": 1000000
+            }
+          ]
+        },
+        "standardDeduction": {
+          "single": 11550,
+          "married": 23150
+        },
+        "personalExemption": {
+          "kind": "deduction",
+          "single": 5400,
+          "married": 10800,
+          "dependent": 5400
+        },
+        "notes": "ADV 2026-24 (Nov 25, 2026): 2027 brackets $84,700 / $192,550; standard deduction $11,550 single / $23,150 MFJ ($17,350 HOH, $11,575 MFS); exemption $5,400; phase-out range $269,550-$300,350. NEW HIGH-INCOME SURTAX of 1% on personal income over $1,000,000 for tax year 2027 (2% in 2028, 3% in 2029) IS ALREADY INCLUDED as the 6.99% bracket (5.99% + 1%); do not add it again.",
+        "verifiedAgainst": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-11/ADV_2026_24_Inflation_Adjustments.pdf"
+      }
+    },
+    {
+      "state": "South Carolina",
+      "abbr": "SC",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0199,
+            "from": 0
+          },
+          {
+            "rate": 0.0521,
+            "from": 30000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0199,
+            "from": 0
+          },
+          {
+            "rate": 0.0521,
+            "from": 30000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 15000,
+        "married": 30000
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 0,
+        "married": 0,
+        "dependent": 5040
+      },
+      "notes": "MAJOR 2026 OVERHAUL (Act 110 of 2026, H.4216, effective May 30, 2026 and applying to tax years beginning after 2025; SCDOR Information Letter #26-23 and SCDOR individual income tax page): two brackets for all filing statuses, 1.99% on taxable income under $30,000 and 5.21% from $30,000 (tax = 5.21% x taxable income minus $966). Tax Foundation's table still shows the old 0%/3%/6% structure (see disagreements). South Carolina decoupled from the federal standard/itemized deductions: taxable income now starts from federal AGI and the federal standard deduction is replaced by the South Carolina Income Adjusted Deduction (SCIAD): $15,000 single/MFS, $22,500 HOH, $30,000 MFJ, which PHASES OUT with federal AGI: single full up to $40,000, reduced by $15,000 x (AGI - 40,000)/55,000, zero at $95,000; MFJ full up to $80,000, reduced by $30,000 x (AGI - 80,000)/110,000, zero at $190,000; HOH full up to $60,000, zero at $142,500 (reduction rounded down to a multiple of $10). No personal exemption; dependent exemption deduction $5,040 per dependent for 2026. Bracket amounts are indexed annually. Top rate may be cut further from 2027 if revenue triggers are met. No local income taxes.",
+      "verifiedAgainst": "https://dor.sc.gov/sites/dor/files/policies/IL26-23.pdf"
+    },
+    {
+      "state": "South Dakota",
+      "abbr": "SD",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "Tennessee",
+      "abbr": "TN",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "Texas",
+      "abbr": "TX",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "Utah",
+      "abbr": "UT",
+      "type": "flat",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0445,
+            "from": 0
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0445,
+            "from": 0
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "credit",
+        "single": 966,
+        "married": 1932,
+        "dependent": 130.02
+      },
+      "notes": "Flat 4.45% for 2026 (SB 60 of 2026 cut it from 4.5%; DRAFT 2026 Form TC-40 and Utah Code 59-10-104). Tax Foundation's table shows 4.5% (see disagreements). Utah has no standard deduction or exemption as such; instead a nonrefundable TAXPAYER TAX CREDIT equal to 6% of (federal standard or itemized deduction, excluding state income tax, plus the Utah personal exemption of $2,167 per qualifying dependent). The credit amounts shown assume the 2026 federal standard deduction: 6% x $16,100 = $966 single, 6% x $32,200 = $1,932 MFJ, and 6% x $2,167 = $130.02 per dependent. The credit PHASES OUT by 1.3 cents per dollar of Utah taxable income above $18,696 single/MFS, $28,045 HOH, $37,392 MFJ. Utah starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://files.tax.utah.gov/tax/forms/drafts/tc-40.pdf"
+    },
+    {
+      "state": "Vermont",
+      "abbr": "VT",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0335,
+            "from": 0
+          },
+          {
+            "rate": 0.066,
+            "from": 50750
+          },
+          {
+            "rate": 0.076,
+            "from": 122850
+          },
+          {
+            "rate": 0.0875,
+            "from": 256300
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0335,
+            "from": 0
+          },
+          {
+            "rate": 0.066,
+            "from": 84700
+          },
+          {
+            "rate": 0.076,
+            "from": 204750
+          },
+          {
+            "rate": 0.0875,
+            "from": 312050
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 7850,
+        "married": 15700
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 5400,
+        "married": 10800,
+        "dependent": 5400
+      },
+      "notes": "2026 brackets from the Vermont Department of Taxes 2026 Form IN-114 instructions ('2026 Preliminary Vermont Tax Rates') and consistent with the Department's 2026 percentage-method withholding tables; the final '2026 VT Rate Schedules' document could not be fetched (see unverified). Tax Foundation's table shows the 2025 figures (see disagreements). Standard deduction $7,850 single/MFS, $15,700 MFJ ($11,800 HOH) and personal exemption $5,400 per person (taxpayer, spouse, each dependent) are from the Department's 2026 Fall Symposium slides. Taxpayers with federal AGI over $150,000 pay the greater of the regular tax or 3% of federal AGI. Starts from federal AGI. A Child Care Contribution also applies (0.11% of self-employment income per the IN-114 instructions; a payroll version applies to wages, rate split not researched). No local income taxes.",
+      "verifiedAgainst": "https://tax.vermont.gov/sites/tax/files/documents/IN-114-Instr-2026.pdf"
+    },
+    {
+      "state": "Virginia",
+      "abbr": "VA",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.03,
+            "from": 3000
+          },
+          {
+            "rate": 0.05,
+            "from": 5000
+          },
+          {
+            "rate": 0.0575,
+            "from": 17000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.02,
+            "from": 0
+          },
+          {
+            "rate": 0.03,
+            "from": 3000
+          },
+          {
+            "rate": 0.05,
+            "from": 5000
+          },
+          {
+            "rate": 0.0575,
+            "from": 17000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 8750,
+        "married": 17500
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 930,
+        "married": 1860,
+        "dependent": 930
+      },
+      "notes": "2026 Form 760 instructions (Tax Rate Schedule; same schedule for all filing statuses). Standard deduction $8,750 single / $17,500 MFJ for 2026. Personal exemption $930 per person (+$800 each for age 65+ or blind). Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/2026-760-instructions.pdf"
+    },
+    {
+      "state": "Washington",
+      "abbr": "WA",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No tax on wages. Washington taxes only long-term capital gains (7% above a roughly $278,000 standard deduction, 9% above $1,000,000). The WA Cares long-term-care payroll premium (0.58% of wages) and Paid Family and Medical Leave premiums are withheld from paychecks. Per the Tax Foundation's 2027 State Tax Competitiveness Index, a new 9.9% tax on income above $1 million was enacted in 2026 to take effect in 2028.",
+      "verifiedAgainst": null
+    },
+    {
+      "state": "West Virginia",
+      "abbr": "WV",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.0211,
+            "from": 0
+          },
+          {
+            "rate": 0.0281,
+            "from": 10000
+          },
+          {
+            "rate": 0.0316,
+            "from": 25000
+          },
+          {
+            "rate": 0.0422,
+            "from": 40000
+          },
+          {
+            "rate": 0.0458,
+            "from": 60000
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.0211,
+            "from": 0
+          },
+          {
+            "rate": 0.0281,
+            "from": 10000
+          },
+          {
+            "rate": 0.0316,
+            "from": 25000
+          },
+          {
+            "rate": 0.0422,
+            "from": 40000
+          },
+          {
+            "rate": 0.0458,
+            "from": 60000
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 2000,
+        "married": 4000,
+        "dependent": 2000
+      },
+      "notes": "SB 392 (signed March 31, 2026) cut all rates by 5% retroactive to Jan 1, 2026; rates shown are from the West Virginia Tax Division '2026 Income Tax Rate Cut' page. Tax Foundation's table still shows the pre-cut rates 2.22%-4.82% (see disagreements). Single, HOH and MFJ share one schedule (married filing separately uses half-width brackets: $5,000 / $12,500 / $20,000 / $30,000). No standard deduction. Personal exemption $2,000 per exemption (from Tax Foundation). Starts from federal AGI. No county/city income taxes found.",
+      "verifiedAgainst": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx"
+    },
+    {
+      "state": "Wisconsin",
+      "abbr": "WI",
+      "type": "graduated",
+      "brackets": {
+        "single": [
+          {
+            "rate": 0.035,
+            "from": 0
+          },
+          {
+            "rate": 0.044,
+            "from": 15110
+          },
+          {
+            "rate": 0.053,
+            "from": 51950
+          },
+          {
+            "rate": 0.0765,
+            "from": 332720
+          }
+        ],
+        "married": [
+          {
+            "rate": 0.035,
+            "from": 0
+          },
+          {
+            "rate": 0.044,
+            "from": 20150
+          },
+          {
+            "rate": 0.053,
+            "from": 69260
+          },
+          {
+            "rate": 0.0765,
+            "from": 443630
+          }
+        ]
+      },
+      "standardDeduction": {
+        "single": 13960,
+        "married": 25840
+      },
+      "personalExemption": {
+        "kind": "deduction",
+        "single": 700,
+        "married": 1400,
+        "dependent": 700
+      },
+      "notes": "Wisconsin DOR 2026 rate tables and 2026 Form 1-ES standard deduction schedule. SLIDING-SCALE STANDARD DEDUCTION (amount shown is the maximum): single $13,960 up to Wisconsin income of $20,119, then $13,960 less 12% of income over $20,120, reaching $0 at $136,453; MFJ $25,840 up to $29,039, then $25,840 less 19.778% of income over $29,040, reaching $0 at $159,690. Exemptions $700 each for taxpayer, spouse and each dependent (+$250 if 65 or older). Starts from federal AGI. No local income taxes.",
+      "verifiedAgainst": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf"
+    },
+    {
+      "state": "Wyoming",
+      "abbr": "WY",
+      "type": "none",
+      "brackets": {
+        "single": [],
+        "married": []
+      },
+      "standardDeduction": {
+        "single": 0,
+        "married": 0
+      },
+      "personalExemption": {
+        "kind": "none",
+        "single": 0,
+        "married": 0,
+        "dependent": 0
+      },
+      "notes": "No state individual income tax.",
+      "verifiedAgainst": null
+    }
+  ],
+  "changes2027": [
+    {
+      "abbr": "CO",
+      "change": "Amendment 87 (approved Nov 2026) replaces the 4.4% flat tax with graduated rates for tax years beginning on or after Jan 1, 2027: 3.7% to $25,000, 4.2% to $100,000, 4.4% to $500,000, 7.4% to $750,000, 7.9% to $1,000,000, 8.4% above (same for all filing statuses, not inflation-indexed). Rates from the official Blue Book; passage/certification confirmed only via secondary reporting; litigation reported.",
+      "source": "https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf"
+    },
+    {
+      "abbr": "GA",
+      "change": "HB 463 provides further 0.125-point annual cuts from 4.99% toward 3.99% only if revenue conditions are met; NO confirmation was found that a cut (to 4.865%) applies for 2027. HB 463 also raises the dependent exemption by $125 in qualifying years.",
+      "source": "https://dor.georgia.gov/taxes/important-tax-updates"
+    },
+    {
+      "abbr": "HI",
+      "change": "Act 24 (SLH 2026) changes individual rates/brackets for tax years beginning after Dec 31, 2026; rates will range from 1.4% to 13% (new 13% top bracket, reported as over $500,000 single / $1,000,000 joint). Full 2027 bracket table not retrieved.",
+      "source": "https://files.hawaii.gov/tax/news/pubs/26outline.pdf"
+    },
+    {
+      "abbr": "IN",
+      "change": "State rate falls from 2.95% to 2.90% on Jan 1, 2027 (several county rates also change).",
+      "source": "https://www.in.gov/dor/files/dn01.pdf"
+    },
+    {
+      "abbr": "KY",
+      "change": "Rate stays 3.5% for 2027 (no trigger cut); standard deduction rises from $3,360 to $3,470.",
+      "source": "https://revenue.ky.gov/Forms/2027%20Withholding%20Comp%20Formula%2042A003%20TCF.pdf"
+    },
+    {
+      "abbr": "ME",
+      "change": "2027 indexed brackets (single 6.75% from $28,250, 7.15% from $66,850; MFJ $56,500 / $133,750); 2% surcharge thresholds indexed to $1,030,400 single / $1,545,600 MFJ; personal exemption $5,450; standard deduction returns to the federal amount ($16,600 / $33,200).",
+      "source": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2027.pdf"
+    },
+    {
+      "abbr": "MI",
+      "change": "Personal exemption rises from $5,900 to $6,100 for 2027; withholding rate remains 4.25% (the statutory formula could still adjust the 2027 rate when Treasury announces it in spring 2027).",
+      "source": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information"
+    },
+    {
+      "abbr": "MN",
+      "change": "2027 inflation-adjusted brackets (single 6.8% from $34,390, 7.85% from $112,980, 9.85% from $209,740; MFJ $50,280 / $199,750 / $348,890); standard deduction $15,800 / $31,600; dependent exemption $5,500.",
+      "source": "https://www.revenue.state.mn.us/minnesota-income-tax-rates-and-brackets"
+    },
+    {
+      "abbr": "MS",
+      "change": "Rate on taxable income over $10,000 falls from 4% to 3.75% for tax year 2027 (3.5% scheduled for 2028 per secondary reporting).",
+      "source": "https://www.dor.ms.gov/individual/tax-rates"
+    },
+    {
+      "abbr": "MO",
+      "change": "No rate cut: 2027 withholding formula keeps the 4.7% top rate with inflation-adjusted brackets; standard deduction follows the federal 2027 amount ($16,600 single per secondary reporting). 2027 return rate schedule not yet published.",
+      "source": "https://dor.mo.gov/forms/Withholding%20Table%20-%20ALL_2027.pdf"
+    },
+    {
+      "abbr": "MT",
+      "change": "HB 337 second step: top rate falls from 5.65% to 5.4% and the 4.7% bracket widens to $65,000 single / $130,000 MFJ ($97,500 HOH) for 2027.",
+      "source": "https://revenue.mt.gov/news/recent-news/HB-337"
+    },
+    {
+      "abbr": "NE",
+      "change": "Top rate falls from 4.55% to 3.99% for 2027 (final step of LB 754); 2027 brackets single $4,270 / $25,570, MFJ $8,520 / $51,150; standard deduction $9,100 / $18,200; personal exemption credit $181 (draft 2027 Form 1040N-ES).",
+      "source": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/drafts/f_1040n-es.pdf"
+    },
+    {
+      "abbr": "NY",
+      "change": "Second and final phase of the rate reductions on the lower brackets (enacted by Ch. 59, Laws of 2025) takes effect for tax year 2027; 2027 withholding tables (NYS-50-T-NYS 1/27) were revised accordingly. The exact 2027 statutory rates were not retrieved.",
+      "source": "https://www.tax.ny.gov/guidance/new/2026/income.htm"
+    },
+    {
+      "abbr": "NC",
+      "change": "Rate falls from 3.99% to 3.49% for tax years 2027-2029 (S.L. 2026-41 replaced the revenue triggers with a fixed schedule: 3.24% for 2030-2032, 2.99% after 2032). 2027 withholding rate is 3.59%.",
+      "source": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-153.7.html"
+    },
+    {
+      "abbr": "OK",
+      "change": "No rate change confirmed for 2027 (top rate stays 4.5%). Secondary reporting (HPPR, Dec 22, 2026) says the December 2026 Board of Equalization review did not meet the trigger for a 0.25-point cut, which in any case would apply from tax year 2028.",
+      "source": "https://www.hppr.org/hppr-news/2026-12-22/dont-expect-an-income-tax-cut-this-year-oklahoma-board-certifies-revenues-authorized-expenditures"
+    },
+    {
+      "abbr": "RI",
+      "change": "New high-income surtax: 1% on personal income over $1,000,000 for tax year 2027 (2% in 2028, 3% from 2029); 2027 indexed brackets $84,700 / $192,550; standard deduction $11,550 / $23,150; exemption $5,400; phase-out range $269,550-$300,350.",
+      "source": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-11/ADV_2026_24_Inflation_Adjustments.pdf"
+    },
+    {
+      "abbr": "SC",
+      "change": "From tax year 2027 the 5.21% top rate is cut further if the Board of Economic Advisors projects at least 5% individual income tax revenue growth (final determination uses the forecast in effect on Feb 15), and the $30,000 bracket amount is inflation-indexed. Whether a 2027 cut was triggered, and the 2027 bracket amount, were NOT confirmed.",
+      "source": "https://dor.sc.gov/sites/dor/files/policies/IL26-23.pdf"
+    },
+    {
+      "abbr": "VA",
+      "change": "Standard deduction rises from $8,750 / $17,500 to $9,200 single / $18,400 MFJ for tax year 2027 (2026 Appropriation Act; $9,300 / $18,600 for 2028-2029 per search excerpt of Virginia Tax guidance). Rates unchanged.",
+      "source": "https://www.tax.virginia.gov/news/new-virginia-tax-laws"
+    },
+    {
+      "abbr": "US",
+      "change": "Not a state change, but relevant to conformity states (CO, ID, IA, MO, MT, NM, ND, DC, ME from 2027): federal standard deduction for 2027 is $16,600 single / $33,200 MFJ according to Maine Revenue Services' 2027 schedule.",
+      "source": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/ind_tax_rate_sched_2027.pdf"
+    }
+  ],
+  "unverified": [
+    "ID: 2026 zero-bracket threshold (start of the 5.3% bracket) set to null for single and married; Idaho's 2026 forms/rate schedule were not published when checked. 2025 values were $4,811 single / $9,622 MFJ.",
+    "AR: exact first-bracket threshold of the upper table for net income above $94,700 (about $4,700 at 2%, then 3.7%) and the $94,701-$97,600 bracket-adjustment table are described in notes only; the DFA form and the Legislative Tax Handbook are not fully consistent ($4,700 vs $4,501).",
+    "VT: 2026 bracket thresholds come from the IN-114 instructions, where they are labelled 'preliminary' (they match the 2026 withholding tables); the final '2026 VT Rate Schedules' PDF could not be fetched.",
+    "MA: mass.gov returned HTTP 403 to direct fetches; the 5% rate, $1,107,750 surtax threshold and $4,400/$8,800/$1,000 exemptions were confirmed only from search-result excerpts of mass.gov pages (some of them draft 2026 forms).",
+    "CO: tax.colorado.gov blocked direct fetches; the 2026 4.4% rate is confirmed from the official 2026 Blue Book. For y2027, passage and certification of Amendment 87 rest on secondary reporting, and litigation was reported.",
+    "IA: revenue.iowa.gov blocked direct fetches; the 3.8% 2026 rate was confirmed only from a search-result excerpt of the Department's press release. $40 exemption credit and standard deduction conformity are Tax Foundation only.",
+    "LA: 2026 standard deduction ($12,875 / $25,750) is Tax Foundation only; the state pages fetched show the $12,500 base amount for 2025 and the indexing rule.",
+    "NM: all figures are Tax Foundation only (no New Mexico rate schedule fetched).",
+    "AL: standard deduction and exemption amounts/phase-downs are Tax Foundation only (rates confirmed on the ADOR site).",
+    "DE: bracket thresholds, standard deduction and $110 credit are Tax Foundation only (state FAQ confirms only the 2.2%-6.6% range and the $60,000 top threshold).",
+    "DC: standard deduction ($16,100 / $32,200 by federal conformity) is Tax Foundation only; rates confirmed on the OTR site.",
+    "AZ: dependent tax credit amounts ($100 / $25) and phase-out are Tax Foundation only.",
+    "WV: $2,000 personal exemption is Tax Foundation only (rates confirmed on the WV Tax Division site).",
+    "NE: 2026 standard deduction ($8,850 / $17,700) and $176 exemption credit confirmed only via Tax Foundation and search excerpts of Nebraska DOR forms; y2027 figures are from a DRAFT 2027 Form 1040N-ES.",
+    "OH: 2026 figures come from the DRAFT 2026 IT 1040 booklet (final due January 2027). UT: 2026 figures come from the DRAFT 2026 Form TC-40.",
+    "CA: 2026 exemption-credit phase-out AGI thresholds and 2026 SDI rate not confirmed. ME: 2026 dependent credit amount and standard-deduction/exemption phase-out thresholds not confirmed. MN: the dependent-exemption phase-out thresholds in notes are from the 2026 inflation-adjusted amounts table; the phase-out formula itself was not researched.",
+    "Federal 2027 standard deduction ($16,600 / $33,200), used in the CO, ME and MT y2027 objects, was inferred from Maine Revenue Services' 2027 schedule rather than an IRS document.",
+    "2027 items not confirmed: exact NY 2027 rates; HI 2027 bracket table (Act 24); whether GA (4.865%) or SC trigger-based cuts apply for 2027; MI final 2027 rate (announced in spring); OK 2027 (secondary source only); MA, CA, OR and other states' 2027 inflation-indexed amounts were not researched.",
+    "States with no y2027 object should be assumed to have NO confirmed complete 2027 data, not 'unchanged'.",
+    "Local tax remarks in notes (which cities/counties levy wage or income taxes) are background context from Tax Foundation footnote (a) and general knowledge; local rates were not researched except Maryland's county range.",
+    "Several states (e.g. AR, DE, IA, KY, MO, MS, MT) let married couples compute tax separately on a combined return, which can lower tax versus the married brackets shown; those rules were not researched."
+  ],
+  "disagreements": [
+    "AZ: Tax Foundation standard deduction $8,350 single / $16,700 MFJ (says AZ conforms to pre-OBBBA amounts); Arizona 2026 Form 140 instructions say $16,100 / $32,200. Used state.",
+    "AR: Tax Foundation shows 2% from $0 and 3.9% above $4,600 (high-income table, 2025 law); Arkansas cut the top rate to 3.7% retroactive to Jan 1, 2026 (Acts 1 and 2 of 2026 1st Ex. Sess.) and DFA's 2026 table for income up to $94,700 is 0% / 2% / 3% / 3.4% / 3.7% at $0 / $5,600 / $11,200 / $16,000 / $26,400. Used state (standard table).",
+    "CA: Tax Foundation shows 2025 brackets (e.g. 2% from $11,079 single), standard deduction $5,540 / $11,080, exemption credits $153 / $306 and dependent credit $153; FTB 2026 figures are brackets starting $11,456 single / $22,912 MFJ, standard deduction $5,900 / $11,800, credits $158 / $316 and dependent credit $491 (the dependent credit was already $475 for 2025, so Tax Foundation's $153 is wrong for any year). Used state.",
+    "GA: Tax Foundation 5.19%, standard deduction $12,000 / $24,000, dependent exemption $4,000; Georgia DOR (HB 463, retroactive to Jan 1, 2026) 4.99%, $15,000 / $30,000, $5,000. Used state.",
+    "HI: Tax Foundation standard deduction $4,400 / $8,800; Hawaii 2026 Form N-11 instructions $8,000 / $16,000. Used state. (Brackets agree.)",
+    "ME: Tax Foundation standard deduction $8,350 / $16,700, brackets at $27,399 / $64,849 single and $54,849 / $129,749 MFJ, top rate 7.15%; Maine Revenue Services 2026 schedule: standard deduction $15,700 / $31,400, brackets at $27,400 / $64,850 and $54,850 / $129,750, plus a new 2% surcharge above $1,000,000 single / $1,500,000 MFJ (9.15% top). Used state.",
+    "MD: Tax Foundation (and the Comptroller's own 2026 estimated-tax worksheet) standard deduction $3,350 / $6,700; the 2026 Maryland resident booklet and 2026 withholding guide say $3,400 single and $6,850 joint. Used the 2026 resident booklet. (Brackets agree.)",
+    "MA: Tax Foundation surtax threshold $1,083,150 (2025); mass.gov 2026 threshold $1,107,750. Used state.",
+    "NJ: Tax Foundation shows 5.53%; the NJ-1040 rate schedule uses 5.525%. Used state.",
+    "ND: Tax Foundation shows 2025 thresholds ($48,475 / $244,825 single; $80,975 / $298,075 MFJ); 2026 Form ND-1ES shows $49,575 / $250,400 single and $82,800 / $304,850 MFJ. Used state.",
+    "OR: Tax Foundation exemption credit $256 / $512 (2025); 2026 Form OR-40 instructions use $263 per exemption. Used state. (Brackets and standard deduction agree.)",
+    "SC: Tax Foundation shows 0% / 3% (from $3,640) / 6% (from $18,230), federal-conformity standard deduction $8,350 / $16,700 and dependent exemption $4,930; Act 110 of 2026 (retroactive to tax year 2026) sets 1.99% under $30,000 and 5.21% from $30,000, replaces the standard deduction with the SCIAD ($15,000 / $30,000, phased out by AGI) and the 2026 dependent exemption is $5,040. Used state.",
+    "UT: Tax Foundation 4.5% and $2,111 dependent exemption (2025); Utah's 2026 rate is 4.45% (SB 60) and the draft 2026 TC-40 uses $2,167. Used state. Tax Foundation lists the $966 / $1,932 taxpayer credit as a 'standard deduction' credit; here it is recorded under personalExemption (kind credit) with standardDeduction 0.",
+    "VT: Tax Foundation shows 2025 figures (brackets $49,400 / $119,700 / $249,700 single and $82,500 / $199,450 / $304,000 MFJ; standard deduction $7,650 / $15,300; exemption $5,300); Vermont 2026 materials show $50,750 / $122,850 / $256,300 single, $84,700 / $204,750 / $312,050 MFJ, standard deduction $7,850 / $15,700, exemption $5,400. Used state.",
+    "WV: Tax Foundation 2.22% / 2.96% / 3.33% / 4.44% / 4.82%; SB 392 (retroactive to Jan 1, 2026) 2.11% / 2.81% / 3.16% / 4.22% / 4.58%. Used state.",
+    "ID: Tax Foundation's 2026 row repeats the 2025 zero-bracket amounts ($4,811 / $9,622); the 2026 amounts could not be confirmed from Idaho, so they are null here rather than copied.",
+    "Classification: Tax Foundation lists ID, MS, OH as flat-rate states and ND, OK, MO, DE with a first bracket starting above $0; because those states tax the first slice at 0%, they are encoded here as type 'graduated' with an explicit 0% bracket from $0 so that bracket-by-bracket math works.",
+    "Surtaxes: Tax Foundation folds the CA 1% mental health tax and MA 4% surtax into its bracket tables; this file does the same (and also folds in the ME 2% surcharge and, in y2027, the RI 1% surtax), flagged in each state's notes."
+  ]
+}

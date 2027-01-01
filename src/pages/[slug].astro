@@ -9,6 +9,8 @@ import { CATEGORIES, CATEGORY_BY_ID, type Category } from '../lib/categories';
 import { breadcrumbs, calculatorSchema, itemList } from '../lib/schema';
 import { WAGES, SALARIES } from '../lib/pay-pages';
 import { usd0 } from '../lib/format';
+import { STATE_RULES } from '../lib/state-tax';
+import { slugifyState } from '../lib/tax';
 
 export function getStaticPaths() {
   return [
@@ -65,6 +67,14 @@ const embedCode = page
               <Fragment set:html={s.html} />
             </section>
           ))}
+          {page.slug === 'paycheck-calculator' && (
+            <section>
+              <h2>Paycheck calculator by state</h2>
+              <ul class="dir-links">
+                {STATE_RULES.map((x) => <li><a href={`/paycheck-calculator/${slugifyState(x.state)}/`}>{x.state}</a></li>)}
+              </ul>
+            </section>
+          )}
           {page.slug === 'hourly-to-salary-calculator' && (
             <section>
               <h2>Common hourly wages as annual salaries</h2>
